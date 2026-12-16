@@ -1,6 +1,6 @@
 // Generado por actualizar.mjs: no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T21:25:10.283Z",
+ "actualizado": "2026-12-16T21:34:37.899Z",
  "canciones": [
   {
    "titulo": "Se Fue Viral",
@@ -16,7 +16,7 @@ window.DATOS = {
    "spotifyId": "71q4nNysHdBhXQJI9qnhNd",
    "youtubeId": "zc5U2KFCqW4",
    "spotify": 33245807,
-   "youtube": 91865786
+   "youtube": 91865962
   },
   {
    "titulo": "Party de Gangsters",
@@ -32,7 +32,7 @@ window.DATOS = {
    "spotifyId": "4uBFS0dpTUyZEGrjEGfZcs",
    "youtubeId": "il4CDATjYkw",
    "spotify": 6288472,
-   "youtube": 44558024
+   "youtube": 44558205
   },
   {
    "titulo": "Amor Fugaz",
@@ -48,7 +48,7 @@ window.DATOS = {
    "spotifyId": "5udFc94o8893fQQ6NZR1Aj",
    "youtubeId": "LFprqiYMlEM",
    "spotify": 29656455,
-   "youtube": 11697742
+   "youtube": 11697871
   },
   {
    "titulo": "Boomerang",
@@ -64,7 +64,7 @@ window.DATOS = {
    "spotifyId": "7MdclwUP8MRh92aWSrkjrw",
    "youtubeId": "nWz54k0uShQ",
    "spotify": 18020071,
-   "youtube": 3917349
+   "youtube": 3917387
   },
   {
    "titulo": "2 Extraños",
@@ -329,7 +329,7 @@ window.DATOS = {
  "historial": [
   {
    "dia": "2026-12-16",
-   "total": 264942636,
+   "total": 264943160,
    "canciones": 19
   }
  ],
@@ -349,7 +349,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 91865786
+   "n": 91865962
   },
   "sp:4uBFS0dpTUyZEGrjEGfZcs": {
    "titulo": "Party de Gangsters",
@@ -366,7 +366,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 44558024
+   "n": 44558205
   },
   "sp:5udFc94o8893fQQ6NZR1Aj": {
    "titulo": "Amor Fugaz",
@@ -384,7 +384,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 11697742
+   "n": 11697871
   },
   "sp:7MdclwUP8MRh92aWSrkjrw": {
    "titulo": "Boomerang",
@@ -402,7 +402,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 3917349
+   "n": 3917387
   },
   "sp:71B22Wm5gCPZirOHlG2pR0": {
    "titulo": "2 Extraños",

@@ -160,7 +160,7 @@ footer { padding-block: 24px 44px; border-top: 1px solid var(--linea); font-size
   .play { grid-area: play; width: 40px; height: 40px; }
   .detalle { padding-inline: 7px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flota { animation: none; } .humo video { display: none; } .humo { background: url(img/fondo.webp) center / cover; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flota { animation: none; } }
 @media (max-width: 340px) {
   .total { font-size: 27px; }
   #listaRedes { grid-template-columns: minmax(0, 1fr); }

@@ -192,7 +192,6 @@ $('listaServicios').append(...P.servicios.map((s) => el('article', { className: 
 
 // El humo se carga después que la página y solo se mueve mientras está a la vista.
 addEventListener('load', () => {
-  if (sinMovimiento) return;
   const vista = new IntersectionObserver((entradas) => entradas.forEach((e) => {
     if (e.isIntersecting) e.target.play().catch(() => {});
     else e.target.pause();

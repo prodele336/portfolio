@@ -16,6 +16,9 @@ Edita `sitio/perfil.js`.
 ## Subir tus cambios
 Después de agregar canciones o cambiar textos en tu PC, doble clic en `Publicar cambios.bat`.
 
+## Fotos de artistas
+Se toman solas del perfil de cada artista en Spotify y se renuevan en cada actualización.
+
 ## Publicar en internet con actualización diaria (gratis, con GitHub)
 1. Crea un repositorio en GitHub y sube esta carpeta a la rama `main` (sin `node_modules`).
 2. En el repositorio: Settings → Pages → Source: **GitHub Actions**.

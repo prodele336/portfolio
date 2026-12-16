@@ -19,7 +19,19 @@ $('intro').textContent = P.intro;
 $('foto').src = P.foto;
 $('foto').alt = P.nombre;
 document.querySelectorAll('[data-contacto]').forEach((a) => (a.href = P.contacto));
-$('enlaces').append(...P.enlaces.map((l, i) => enlace(l.texto, l.url, i ? 'boton hueco' : 'boton')));
+
+// Redes (iconos propios, dibujados con trazos simples)
+const iconos = {
+  instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>',
+  tiktok: '<path d="M14 4v11a4 4 0 1 1-4-4M14 4c.5 3 2.5 4.8 5.5 5"/>',
+  youtube: '<rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="M10 9.5l5 2.5-5 2.5z"/>',
+};
+$('listaRedes').append(...P.redes.map((r) => {
+  const a = el('a', { href: r.url, target: '_blank', rel: 'noopener' });
+  a.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true">${iconos[r.icono]}</svg>`;
+  a.append(el('span', {}, el('strong', { textContent: r.texto }), el('small', { textContent: r.usuario })));
+  return a;
+}));
 
 // Contador
 const spotify = D.canciones.reduce((t, c) => t + c.spotify, 0);
@@ -67,9 +79,11 @@ for (const c of D.canciones) {
     if (!propios.has(nombre.toLowerCase())) artistas.set(nombre, (artistas.get(nombre) || 0) + suma(c));
   }
 }
-const fotos = P.fotosArtistas || {};
-$('artistas').append(...[...artistas].sort((a, b) => b[1] - a[1]).map(([n]) => el('li', { className: fotos[n] ? 'con-foto' : '' },
-  fotos[n] ? el('img', { src: fotos[n], alt: '', loading: 'lazy' }) : null,
+// Fotos de Spotify; lo que pongas en perfil.js tiene prioridad.
+const manuales = Object.fromEntries(Object.entries(P.fotosArtistas || {}).map(([n, f]) => [n.toLowerCase(), f]));
+const fotos = { ...D.fotos, ...manuales };
+$('artistas').append(...[...artistas].sort((a, b) => b[1] - a[1]).map(([n]) => el('li', { className: fotos[n.toLowerCase()] ? 'con-foto' : '' },
+  fotos[n.toLowerCase()] ? el('img', { src: fotos[n.toLowerCase()], alt: '', loading: 'lazy' }) : null,
   el('span', { textContent: n }))));
 
 // Canciones

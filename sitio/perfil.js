@@ -3,22 +3,17 @@ window.PERFIL = {
   nombre: 'Prod Ele',
   titular: 'Productor musical',
   ubicacion: 'Buenos Aires, Argentina',
-  desde: 2021,
+  desde: 2019,
   intro: 'Beats a medida, producción de voces, mezcla y máster. De tu habitación a Spotify y YouTube.',
   foto: 'img/ele.jpg',
-  // Fotos de artistas en "Trabajé con". El nombre debe coincidir con el de Spotify o YouTube.
-  fotosArtistas: {
-    'The La Planta': 'img/la-planta.webp',
-    'Roze Oficial': 'img/roze.webp',
-    'Amigo de Artistas': 'img/amigo-de-artistas.webp',
-    'Callejero Fino': 'img/callejero-fino.webp',
-    'Kaleb Di Masi': 'img/kaleb.webp',
-    'Klim': 'img/klim.webp',
-  },
+  // Las fotos de artistas salen solas de Spotify. Para forzar otra: 'Nombre': 'img/archivo.jpg'
+  fotosArtistas: {},
   contacto: 'https://www.instagram.com/ele.prod/',
-  enlaces: [
-    { texto: 'Instagram', url: 'https://www.instagram.com/ele.prod/' },
-    { texto: 'Mentorías', url: 'https://www.instagram.com/ele.mixing/' },
+  redes: [
+    { icono: 'tiktok', texto: 'TikTok', usuario: '@prod.ele', url: 'https://www.tiktok.com/@prod.ele' },
+    { icono: 'instagram', texto: 'Producciones', usuario: '@ele.prod', url: 'https://www.instagram.com/ele.prod/' },
+    { icono: 'instagram', texto: 'Mentorías', usuario: '@ele.mixing', url: 'https://www.instagram.com/ele.mixing/' },
+    { icono: 'youtube', texto: 'YouTube', usuario: '@Prod_ELE', url: 'https://www.youtube.com/@Prod_ELE' },
   ],
   // Nombres que sos vos: no aparecen en "Trabajé con".
   alias: ['Prod Ele', 'ELE', 'Prod. ELE 336'],

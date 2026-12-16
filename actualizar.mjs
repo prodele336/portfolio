@@ -42,7 +42,23 @@ async function spotify(navegador, id) {
         artistas: m('meta[name="music:musician_description"]') || m('meta[property="og:description"]').split(' · ')[0],
       };
     });
-    return { ...meta, n };
+    const ids = await pagina.locator('meta[name="music:musician"]').evaluateAll((ms) => ms.map((m) => m.content.split('/').pop()));
+    return { ...meta, ids, n };
+  } finally {
+    await pagina.close();
+  }
+}
+
+// La foto de perfil que el artista tiene hoy en Spotify.
+async function artista(navegador, id) {
+  const pagina = await navegador.newPage({ locale: 'es-ES' });
+  try {
+    await pagina.goto(`https://open.spotify.com/artist/${id}`, { waitUntil: 'domcontentloaded', timeout: 45000 });
+    await pagina.locator('meta[property="og:image"]').waitFor({ state: 'attached', timeout: 25000 });
+    return await pagina.evaluate(() => ({
+      nombre: document.querySelector('meta[property="og:title"]').content,
+      foto: document.querySelector('meta[property="og:image"]').content,
+    }));
   } finally {
     await pagina.close();
   }
@@ -120,6 +136,7 @@ async function actualizar() {
 
   const canciones = [];
   const usados = new Set(); // un mismo enlace nunca se cuenta dos veces
+  const fotos = {}; // nombre en minúsculas -> foto de Spotify
   try {
     for (const [i, linea] of lineas.entries()) {
       const c = leerLinea(linea);
@@ -143,6 +160,16 @@ async function actualizar() {
       canciones.push(cancion);
       console.log(`[${i + 1}/${lineas.length}] ${cancion.titulo}: ${(cancion.spotify + cancion.youtube).toLocaleString('es-AR')}`);
     }
+
+    const ids = new Set(Object.values(cuentas).flatMap((d) => d.ids || []));
+    for (const id of ids) {
+      try {
+        const a = await artista(navegador, id);
+        fotos[a.nombre.toLowerCase()] = a.foto;
+      } catch {
+        console.log(`No pude leer la foto del artista ${id}; se mantiene la anterior.`);
+      }
+    }
   } finally {
     await navegador.close();
   }
@@ -155,7 +182,7 @@ async function actualizar() {
   // Un día con fallos sin número guardado daría un total falso: no entra en el historial.
   if (!fallos.some((f) => !f.includes('anterior') && !f.startsWith('Enlace'))) historial.push({ dia: hoy, total, canciones: canciones.length });
 
-  const datos = { actualizado: new Date().toISOString(), canciones, historial: historial.slice(-365), cuentas };
+  const datos = { actualizado: new Date().toISOString(), canciones, fotos: { ...previo.fotos, ...fotos }, historial: historial.slice(-365), cuentas };
   await writeFile(SALIDA, `// Generado por actualizar.mjs: no editar a mano.\n${PREFIJO}${JSON.stringify(datos, null, 1)};\n`);
   console.log(`\nListo: ${canciones.length} canciones, ${total.toLocaleString('es-AR')} reproducciones.`);
   if (fallos.length) console.log(`\nAvisos:\n - ${fallos.join('\n - ')}`);

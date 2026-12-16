@@ -43,7 +43,7 @@ $('barraSpotify').style.flex = spotify;
 $('barraYoutube').style.flex = youtube;
 
 const cifra = (nombre, valor, clase) => el('div', { className: clase || '' }, el('dt', { textContent: nombre }), el('dd', { textContent: valor }));
-const cifras = [cifra('Spotify', corto.format(spotify), 'sp'), cifra('YouTube', corto.format(youtube), 'yt'), cifra('Canciones', D.canciones.length), cifra('Desde', P.desde)];
+const cifras = [cifra('Spotify', corto.format(spotify), 'sp'), cifra('YouTube', corto.format(youtube), 'yt'), cifra('Canciones', P.cancionesTrabajadas || D.canciones.length), cifra('Desde', P.desde)];
 
 // Crecimiento: compara con el registro más antiguo de los últimos 30 días.
 const hace30 = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);

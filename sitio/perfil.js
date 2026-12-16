@@ -4,6 +4,7 @@ window.PERFIL = {
   titular: 'Productor musical',
   ubicacion: 'Buenos Aires, Argentina',
   desde: 2019,
+  cancionesTrabajadas: '+200',
   intro: 'Beats a medida, producción de voces, mezcla y máster. De tu habitación a Spotify y YouTube.',
   foto: 'img/ele.jpg',
   // Las fotos de artistas salen solas de Spotify. Para forzar otra: 'Nombre': 'img/archivo.jpg'

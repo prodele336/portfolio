@@ -1,0 +1,25 @@
+# TUS CANCIONES: una canción por línea.
+# Pega en la misma línea todos sus enlaces (Spotify y YouTube), separados por un espacio.
+# Si una canción tiene varios videos (oficial, visualizer, Topic), ponlos todos: se suman.
+# Las líneas que empiezan con # se ignoran.
+# Opcional, al final de la línea:  | Productor, Mezcla
+
+https://open.spotify.com/track/71q4nNysHdBhXQJI9qnhNd https://youtu.be/zc5U2KFCqW4
+https://open.spotify.com/track/4uBFS0dpTUyZEGrjEGfZcs https://youtu.be/il4CDATjYkw
+https://open.spotify.com/track/5udFc94o8893fQQ6NZR1Aj https://youtu.be/LFprqiYMlEM
+https://open.spotify.com/track/7MdclwUP8MRh92aWSrkjrw https://youtu.be/nWz54k0uShQ
+https://open.spotify.com/track/71B22Wm5gCPZirOHlG2pR0 https://youtu.be/uIZdjB9Gn0I
+https://open.spotify.com/track/4QH1EPLR9SSofMDfyyOHQr https://youtu.be/ZgRGKwNOmwI
+https://open.spotify.com/track/2G3SjypscY2BrVQWKcckau https://youtu.be/k9P23XudPpM
+https://open.spotify.com/track/2PUU09IIUDxSNtg5mMB4up
+https://open.spotify.com/track/2TsXkhh43EeIQyER4knt17 https://youtu.be/Quit2XGcErA
+https://open.spotify.com/track/5xnQiCKwKZ4MkNYk311AuL https://youtu.be/JnnlSG2m54A
+https://open.spotify.com/track/6nhwpEdpzmTe1OzYOZBBuY https://youtu.be/YVkShZbhoNU
+https://open.spotify.com/track/21yGsXEd52QIoKSzEeP2gt https://youtu.be/S8VJmMLBbq0
+https://open.spotify.com/track/7ngqoExmEfncD2Er9RPr6M https://youtu.be/a6tPTsGBgco https://youtu.be/n3CBm1Hzm4o
+https://open.spotify.com/track/4HvayXqJgswULJVVBWbPE2 https://youtu.be/Nu-iUkPdqs0 https://youtu.be/O5ia6emsBSs
+https://open.spotify.com/track/1pK3qNX56TE2FGkhQcBJIz https://youtu.be/omoPTV6z3VM https://youtu.be/Bn8fSpGtjCo
+https://open.spotify.com/track/4Tw4rZT40cszJqWAUGhcMn https://youtu.be/SxXnCW98T10 https://youtu.be/-WyMPanou4k
+https://open.spotify.com/track/7yPgG1zEu1WRxDlaJKYnRo https://youtu.be/iCQU-RdEblQ https://youtu.be/nLGHegqmLBc
+https://open.spotify.com/track/2j3WSoUvwCPC307gzU0POO https://youtu.be/2FvBrDjrNL4 https://youtu.be/ZR5UGDBKuDg
+https://open.spotify.com/track/73JDXlfnsNPoNlD4vpPuak https://youtu.be/b_5bpBKZ9R0

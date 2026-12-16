@@ -1,0 +1,134 @@
+const P = window.PERFIL;
+const D = window.DATOS || { canciones: [], historial: [] };
+const $ = (id) => document.getElementById(id);
+const entero = new Intl.NumberFormat('es-AR');
+const corto = new Intl.NumberFormat('es-AR', { notation: 'compact', maximumFractionDigits: 1 });
+const suma = (c) => c.spotify + c.youtube;
+
+// Crea elementos sin interpretar HTML: los títulos vienen de fuera.
+function el(etiqueta, props = {}, ...hijos) {
+  const e = Object.assign(document.createElement(etiqueta), props);
+  e.append(...hijos.filter((h) => h != null));
+  return e;
+}
+const enlace = (texto, href, className) => el('a', { textContent: texto, href, className: className || '', target: '_blank', rel: 'noopener' });
+
+$('sobre').textContent = `${P.titular} · ${P.ubicacion}`;
+$('nombre').textContent = P.nombre;
+$('intro').textContent = P.intro;
+$('foto').src = P.foto;
+$('foto').alt = P.nombre;
+document.querySelectorAll('[data-contacto]').forEach((a) => (a.href = P.contacto));
+$('enlaces').append(...P.enlaces.map((l, i) => enlace(l.texto, l.url, i ? 'boton hueco' : 'boton')));
+
+// Contador
+const spotify = D.canciones.reduce((t, c) => t + c.spotify, 0);
+const youtube = D.canciones.reduce((t, c) => t + c.youtube, 0);
+const total = spotify + youtube;
+$('barraSpotify').style.flex = spotify;
+$('barraYoutube').style.flex = youtube;
+
+const cifra = (nombre, valor, clase) => el('div', { className: clase || '' }, el('dt', { textContent: nombre }), el('dd', { textContent: valor }));
+const cifras = [cifra('Spotify', corto.format(spotify), 'sp'), cifra('YouTube', corto.format(youtube), 'yt'), cifra('Canciones', D.canciones.length), cifra('Desde', P.desde)];
+
+// Crecimiento: compara con el registro más antiguo de los últimos 30 días.
+const hace30 = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
+const recientes = D.historial.filter((h) => h.dia >= hace30);
+const primero = recientes[0];
+// Solo si no cambió el número de canciones: agregar una no es "crecer".
+if (primero && recientes.length > 1 && primero.canciones === D.canciones.length && total > primero.total) {
+  const dias = Math.round((Date.now() - new Date(primero.dia)) / 864e5);
+  cifras.push(cifra(`Últimos ${dias} días`, `+${corto.format(total - primero.total)}`));
+  const min = Math.min(...recientes.map((h) => h.total));
+  const max = Math.max(...recientes.map((h) => h.total));
+  const puntos = recientes.map((h, i) => `${(i / (recientes.length - 1)) * 600},${57 - ((h.total - min) / (max - min || 1)) * 54}`);
+  $('grafico').querySelector('polyline').setAttribute('points', puntos.join(' '));
+  $('grafico').removeAttribute('hidden');
+}
+$('cifras').append(...cifras);
+
+// Animación del total
+const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
+$('total').textContent = entero.format(total);
+if (!sinMovimiento) {
+  const inicio = performance.now();
+  requestAnimationFrame(function paso(ahora) {
+    const t = Math.min(1, Math.max(0, (ahora - inicio) / 1400));
+    $('total').textContent = entero.format(Math.round(total * (1 - (1 - t) ** 3)));
+    if (t < 1) requestAnimationFrame(paso);
+  });
+}
+
+// Artistas, ordenados por reproducciones
+const propios = new Set(P.alias.map((a) => a.toLowerCase()));
+const artistas = new Map();
+for (const c of D.canciones) {
+  for (const nombre of c.artistas.split(', ')) {
+    if (!propios.has(nombre.toLowerCase())) artistas.set(nombre, (artistas.get(nombre) || 0) + suma(c));
+  }
+}
+const fotos = P.fotosArtistas || {};
+$('artistas').append(...[...artistas].sort((a, b) => b[1] - a[1]).map(([n]) => el('li', { className: fotos[n] ? 'con-foto' : '' },
+  fotos[n] ? el('img', { src: fotos[n], alt: '', loading: 'lazy' }) : null,
+  el('span', { textContent: n }))));
+
+// Canciones
+const mayor = Math.max(...D.canciones.map(suma), 1);
+
+function detalle(c) {
+  const src = c.spotifyId
+    ? `https://open.spotify.com/embed/track/${c.spotifyId}`
+    : `https://www.youtube-nocookie.com/embed/${c.youtubeId}`;
+  const reproductor = el('iframe', { src, title: c.titulo, height: c.spotifyId ? 80 : 315, allow: 'autoplay; encrypted-media; fullscreen' });
+  const pie = el('p', {},
+    c.spotifyId && enlace(`Spotify: ${entero.format(c.spotify)}`, `https://open.spotify.com/track/${c.spotifyId}`),
+    c.youtubeId && enlace(`YouTube: ${entero.format(c.youtube)}`, `https://youtu.be/${c.youtubeId}`),
+    el('span', { textContent: c.roles.join(' · ') }));
+  return el('div', { className: 'detalle' }, reproductor, pie);
+}
+
+const pistas = D.canciones.map((c) => {
+  const num = el('span', { className: 'num' });
+  const boton = el('button', { className: 'play', textContent: '▶', ariaLabel: `Escuchar ${c.titulo}`, ariaExpanded: 'false' });
+  const nivel = el('i');
+  nivel.style.width = `${(suma(c) / mayor) * 100}%`;
+  const li = el('li', { className: 'pista' },
+    el('div', { className: 'fila' },
+      num,
+      el('img', { src: c.portada, alt: '', loading: 'lazy' }),
+      el('div', { className: 'info' },
+        el('strong', { textContent: c.titulo, title: c.titulo }),
+        el('span', { textContent: c.artistas }),
+        el('div', { className: 'nivel' }, nivel)),
+      el('div', { className: 'escuchas', title: entero.format(suma(c)) }, corto.format(suma(c)), el('small', { textContent: c.fecha.slice(0, 4) })),
+      boton));
+  boton.addEventListener('click', () => {
+    const abierto = li.querySelector('.detalle');
+    // Un solo reproductor abierto a la vez.
+    document.querySelectorAll('.detalle').forEach((d) => d.remove());
+    document.querySelectorAll('.play').forEach((b) => { b.ariaExpanded = 'false'; b.textContent = '▶'; });
+    if (abierto) return;
+    li.append(detalle(c));
+    boton.ariaExpanded = 'true';
+    boton.textContent = '✕';
+  });
+  return { c, li, num };
+});
+
+function ordenar(por) {
+  pistas.sort((a, b) => (por === 'fecha' ? b.c.fecha.localeCompare(a.c.fecha) : suma(b.c) - suma(a.c)));
+  pistas.forEach((p, i) => (p.num.textContent = String(i + 1).padStart(2, '0')));
+  $('pistas').append(...pistas.map((p) => p.li));
+  document.querySelectorAll('[data-orden]').forEach((b) => (b.ariaPressed = String(b.dataset.orden === por)));
+}
+document.querySelectorAll('[data-orden]').forEach((b) => b.addEventListener('click', () => ordenar(b.dataset.orden)));
+ordenar('escuchas');
+
+const fecha = D.actualizado ? new Date(D.actualizado).toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+$('pie').textContent = `${P.nombre} · Cifras de Spotify y YouTube${fecha ? `, actualizadas el ${fecha}` : ''}.`;
+
+// Servicios
+$('listaServicios').append(...P.servicios.map((s) => el('article', { className: 'servicio' },
+  el('h3', { textContent: s.titulo }),
+  el('p', { textContent: s.resumen }),
+  el('ul', {}, ...s.incluye.map((i) => el('li', { textContent: i }))))));

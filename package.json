@@ -1,0 +1,12 @@
+{
+  "name": "prodele-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "actualizar": "node actualizar.mjs",
+    "agregar": "node actualizar.mjs agregar"
+  },
+  "dependencies": {
+    "playwright-core": "^1.50.0"
+  }
+}

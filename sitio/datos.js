@@ -1,6 +1,6 @@
 // Generado por actualizar.mjs: no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T21:11:08.201Z",
+ "actualizado": "2026-12-16T21:17:45.742Z",
  "canciones": [
   {
    "titulo": "Se Fue Viral",
@@ -16,7 +16,7 @@ window.DATOS = {
    "spotifyId": "71q4nNysHdBhXQJI9qnhNd",
    "youtubeId": "zc5U2KFCqW4",
    "spotify": 33245807,
-   "youtube": 91865700
+   "youtube": 91865750
   },
   {
    "titulo": "Party de Gangsters",
@@ -32,7 +32,7 @@ window.DATOS = {
    "spotifyId": "4uBFS0dpTUyZEGrjEGfZcs",
    "youtubeId": "il4CDATjYkw",
    "spotify": 6288472,
-   "youtube": 44557928
+   "youtube": 44557965
   },
   {
    "titulo": "Amor Fugaz",
@@ -48,7 +48,7 @@ window.DATOS = {
    "spotifyId": "5udFc94o8893fQQ6NZR1Aj",
    "youtubeId": "LFprqiYMlEM",
    "spotify": 29656455,
-   "youtube": 11697671
+   "youtube": 11697742
   },
   {
    "titulo": "Boomerang",
@@ -64,7 +64,7 @@ window.DATOS = {
    "spotifyId": "7MdclwUP8MRh92aWSrkjrw",
    "youtubeId": "nWz54k0uShQ",
    "spotify": 18020071,
-   "youtube": 3917333
+   "youtube": 3917345
   },
   {
    "titulo": "2 Extraños",
@@ -240,7 +240,7 @@ window.DATOS = {
    "spotifyId": "1pK3qNX56TE2FGkhQcBJIz",
    "youtubeId": "omoPTV6z3VM",
    "spotify": 943723,
-   "youtube": 636617
+   "youtube": 636560
   },
   {
    "titulo": "SE ROBÓ MI CORAZÓN",
@@ -329,7 +329,7 @@ window.DATOS = {
  "historial": [
   {
    "dia": "2026-12-16",
-   "total": 264942424,
+   "total": 264942537,
    "canciones": 19
   }
  ],
@@ -349,7 +349,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 91865700
+   "n": 91865750
   },
   "sp:4uBFS0dpTUyZEGrjEGfZcs": {
    "titulo": "Party de Gangsters",
@@ -366,7 +366,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 44557928
+   "n": 44557965
   },
   "sp:5udFc94o8893fQQ6NZR1Aj": {
    "titulo": "Amor Fugaz",
@@ -384,7 +384,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 11697671
+   "n": 11697742
   },
   "sp:7MdclwUP8MRh92aWSrkjrw": {
    "titulo": "Boomerang",
@@ -402,7 +402,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 3917333
+   "n": 3917345
   },
   "sp:71B22Wm5gCPZirOHlG2pR0": {
    "titulo": "2 Extraños",
@@ -600,7 +600,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 355926
+   "n": 355869
   },
   "yt:Bn8fSpGtjCo": {
    "titulo": "",

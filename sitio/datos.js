@@ -1,6 +1,6 @@
 // Generado por actualizar.mjs: no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T21:17:45.742Z",
+ "actualizado": "2026-12-16T21:20:56.762Z",
  "canciones": [
   {
    "titulo": "Se Fue Viral",
@@ -16,7 +16,7 @@ window.DATOS = {
    "spotifyId": "71q4nNysHdBhXQJI9qnhNd",
    "youtubeId": "zc5U2KFCqW4",
    "spotify": 33245807,
-   "youtube": 91865750
+   "youtube": 91865786
   },
   {
    "titulo": "Party de Gangsters",
@@ -32,7 +32,7 @@ window.DATOS = {
    "spotifyId": "4uBFS0dpTUyZEGrjEGfZcs",
    "youtubeId": "il4CDATjYkw",
    "spotify": 6288472,
-   "youtube": 44557965
+   "youtube": 44558024
   },
   {
    "titulo": "Amor Fugaz",
@@ -64,7 +64,7 @@ window.DATOS = {
    "spotifyId": "7MdclwUP8MRh92aWSrkjrw",
    "youtubeId": "nWz54k0uShQ",
    "spotify": 18020071,
-   "youtube": 3917345
+   "youtube": 3917349
   },
   {
    "titulo": "2 Extraños",
@@ -329,7 +329,7 @@ window.DATOS = {
  "historial": [
   {
    "dia": "2026-12-16",
-   "total": 264942537,
+   "total": 264942636,
    "canciones": 19
   }
  ],
@@ -349,7 +349,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 91865750
+   "n": 91865786
   },
   "sp:4uBFS0dpTUyZEGrjEGfZcs": {
    "titulo": "Party de Gangsters",
@@ -366,7 +366,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 44557965
+   "n": 44558024
   },
   "sp:5udFc94o8893fQQ6NZR1Aj": {
    "titulo": "Amor Fugaz",
@@ -402,7 +402,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 3917345
+   "n": 3917349
   },
   "sp:71B22Wm5gCPZirOHlG2pR0": {
    "titulo": "2 Extraños",

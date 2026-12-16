@@ -7,15 +7,18 @@
   <meta name="description" content="Portfolio de Prod Ele, productor musical de Buenos Aires: canciones, reproducciones y servicios.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Las fuentes se cargan sin frenar la primera vista -->
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,700..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  <link rel="preload" href="img/ele.jpg" as="image">
   <link rel="stylesheet" href="estilos.css">
   <link rel="icon" href="img/icono.webp">
 </head>
 <body>
-  <div class="humo arriba" aria-hidden="true"><video autoplay muted loop playsinline poster="img/fondo.webp"><source src="img/humo.webm" type="video/webm"><source src="img/humo.mp4" type="video/mp4"></video></div>
-  <div class="humo abajo" aria-hidden="true"><video autoplay muted loop playsinline poster="img/fondo.webp"><source src="img/humo.webm" type="video/webm"><source src="img/humo.mp4" type="video/mp4"></video></div>
+  <div class="humo arriba" aria-hidden="true"><video muted loop playsinline preload="none" poster="img/fondo.webp"><source src="img/humo.webm" type="video/webm"><source src="img/humo.mp4" type="video/mp4"></video></div>
+  <div class="humo abajo" aria-hidden="true"><video muted loop playsinline preload="none" poster="img/fondo.webp"><source src="img/humo.webm" type="video/webm"><source src="img/humo.mp4" type="video/mp4"></video></div>
   <header class="barra">
-    <a href="#inicio"><img class="logo" src="img/logo.png" alt="Prod Ele"></a>
+    <a href="#inicio"><img class="logo" src="img/logo.png" alt="Prod Ele" width="220" height="68"></a>
     <nav>
       <a href="#canciones">Canciones</a>
       <a href="#servicios">Servicios</a>
@@ -35,7 +38,7 @@
           <a class="boton hueco" href="#servicios">Trabajemos juntos</a>
         </div>
       </div>
-      <img class="foto" id="foto" alt="">
+      <img class="foto" id="foto" src="img/ele.jpg" alt="Prod Ele" width="600" height="900" fetchpriority="high">
     </section>
 
     <section class="contador" aria-label="Reproducciones">
@@ -46,8 +49,8 @@
       <svg id="grafico" viewBox="0 0 600 60" preserveAspectRatio="none" hidden aria-hidden="true"><polyline /></svg>
     </section>
 
-    <img class="flota audifonos" src="img/audifonos.webp" alt="" aria-hidden="true">
-    <img class="flota nota" src="img/nota.webp" alt="" aria-hidden="true">
+    <img class="flota audifonos" src="img/audifonos.webp" alt="" aria-hidden="true" width="950" height="943" loading="lazy">
+    <img class="flota nota" src="img/nota.webp" alt="" aria-hidden="true" width="720" height="829" loading="lazy">
 
     <section class="creditos">
       <h2>Trabajé con</h2>
@@ -76,7 +79,7 @@
     </section>
 
     <section class="cierre">
-      <h2>¿Hacemos tu <mark>próximo tema</mark>?</h2>
+      <h2>¿Hacemos tu <br><mark>próximo tema</mark>?</h2>
       <a class="boton" data-contacto target="_blank" rel="noopener">Escribime por WhatsApp</a>
     </section>
   </main>

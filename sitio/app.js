@@ -13,10 +13,12 @@ function el(etiqueta, props = {}, ...hijos) {
 }
 const enlace = (texto, href, className) => el('a', { textContent: texto, href, className: className || '', target: '_blank', rel: 'noopener' });
 
-$('sobre').textContent = `${P.titular} · ${P.ubicacion}`;
+$('sobre').append(el('span', { textContent: P.titular }), el('span', { textContent: P.ubicacion }));
+// Spotify ofrece cada imagen en varios tamaños: pedimos el que se ve, no el de 640 px.
+const chica = (u) => u.replace('ab67616d0000b273', 'ab67616d00001e02').replace('ab6761610000e5eb', 'ab6761610000f178');
 $('nombre').textContent = P.nombre;
 $('intro').textContent = P.intro;
-$('foto').src = P.foto;
+if ($('foto').getAttribute('src') !== P.foto) $('foto').src = P.foto;
 $('foto').alt = P.nombre;
 document.querySelectorAll('[data-contacto]').forEach((a) => (a.href = P.contacto));
 
@@ -83,7 +85,7 @@ for (const c of D.canciones) {
 const manuales = Object.fromEntries(Object.entries(P.fotosArtistas || {}).map(([n, f]) => [n.toLowerCase(), f]));
 const fotos = { ...D.fotos, ...manuales };
 $('artistas').append(...[...artistas].sort((a, b) => b[1] - a[1]).map(([n]) => el('li', { className: fotos[n.toLowerCase()] ? 'con-foto' : '' },
-  fotos[n.toLowerCase()] ? el('img', { src: fotos[n.toLowerCase()], alt: '', loading: 'lazy' }) : null,
+  fotos[n.toLowerCase()] ? el('img', { src: chica(fotos[n.toLowerCase()]), alt: '', loading: 'lazy', width: 44, height: 44 }) : null,
   el('span', { textContent: n }))));
 
 // Canciones
@@ -154,7 +156,7 @@ const pistas = D.canciones.map((c) => {
   const li = el('li', { className: 'pista' },
     el('div', { className: 'fila' },
       num,
-      el('img', { src: c.portada, alt: '', loading: 'lazy' }),
+      el('img', { src: chica(c.portada), alt: '', loading: 'lazy', width: 56, height: 56 }),
       el('div', { className: 'info' },
         el('strong', { textContent: c.titulo, title: c.titulo }),
         el('span', { textContent: c.artistas }),
@@ -179,11 +181,21 @@ function ordenar(por) {
 document.querySelectorAll('[data-orden]').forEach((b) => b.addEventListener('click', () => ordenar(b.dataset.orden)));
 ordenar('escuchas');
 
-const fecha = D.actualizado ? new Date(D.actualizado).toLocaleDateString('es-AR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-$('pie').textContent = `${P.nombre} · Cifras de Spotify y YouTube${fecha ? `, actualizadas el ${fecha}` : ''}.`;
+const fecha = D.actualizado ? new Date(D.actualizado).toLocaleDateString('es-AR', { day: 'numeric', month: 'numeric', year: 'numeric' }) : '';
+$('pie').textContent = fecha ? `Spotify y YouTube · al ${fecha}` : P.nombre;
 
 // Servicios
 $('listaServicios').append(...P.servicios.map((s) => el('article', { className: 'servicio' },
   el('h3', { textContent: s.titulo }),
   el('p', { textContent: s.resumen }),
   el('ul', {}, ...s.incluye.map((i) => el('li', { textContent: i }))))));
+
+// El humo se carga después que la página y solo se mueve mientras está a la vista.
+addEventListener('load', () => {
+  if (sinMovimiento) return;
+  const vista = new IntersectionObserver((entradas) => entradas.forEach((e) => {
+    if (e.isIntersecting) e.target.play().catch(() => {});
+    else e.target.pause();
+  }));
+  document.querySelectorAll('.humo video').forEach((v) => vista.observe(v));
+});

@@ -21,12 +21,12 @@ window.PERFIL = {
     {
       titulo: 'Mezcla y máster vocal',
       resumen: 'Edición de voces, mezcla y máster listos para publicar.',
-      incluye: ['Videollamada para entender el proyecto', 'Guía para grabar en tu home studio', 'Afinación y ajuste de tiempos', 'Mezcla de voces e integración con el beat', '2 revisiones · entrega en hasta 10 días'],
+      incluye: ['Videollamada para entender el proyecto', 'Guía para grabar en tu home studio', 'Afinación y ajuste de tiempos', 'Mezcla de voces e integración con el beat', 'Versiones instrumental, acapella y performance', 'Clip de 15 segundos masterizado para promocionar', '2 revisiones · entrega en hasta 10 días'],
     },
     {
       titulo: 'Beat exclusivo',
       resumen: 'Hecho a la medida de tu voz, con el 100% de los derechos de master a tu nombre.',
-      incluye: ['Beat en WAV de alta calidad', 'Versión para shows en vivo', 'Documento firmado por ambos', 'Seguimiento por WhatsApp', '2 revisiones · entrega en hasta 10 días'],
+      incluye: ['Beat en WAV de alta calidad', 'Stems por pistas separadas', 'Versión corta para TikTok y Reels', 'Ajuste de tono y BPM a tu voz', 'Versión para shows en vivo', 'Licencia legal de exclusividad para el artista', 'Seguimiento por WhatsApp', '2 revisiones · entrega en hasta 10 días'],
     },
     {
       titulo: 'Producción completa',

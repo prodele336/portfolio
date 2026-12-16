@@ -36,7 +36,7 @@ jobs:
           git config user.name "github-actions"
           git config user.email "github-actions@users.noreply.github.com"
           git add sitio/datos.js
-          git diff --cached --quiet || (git commit -m "Actualizar reproducciones" && git push)
+          git diff --cached --quiet || (git commit -m "Actualizar reproducciones" && git pull --rebase -X theirs && git push)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sitio

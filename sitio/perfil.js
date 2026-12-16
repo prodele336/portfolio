@@ -8,7 +8,7 @@ window.PERFIL = {
   foto: 'img/ele.jpg',
   // Las fotos de artistas salen solas de Spotify. Para forzar otra: 'Nombre': 'img/archivo.jpg'
   fotosArtistas: {},
-  contacto: 'https://www.instagram.com/ele.prod/',
+  contacto: 'https://wa.link/7opx9o',
   redes: [
     { icono: 'tiktok', texto: 'TikTok', usuario: '@prod.ele', url: 'https://www.tiktok.com/@prod.ele' },
     { icono: 'instagram', texto: 'Producciones', usuario: '@ele.prod', url: 'https://www.instagram.com/ele.prod/' },

@@ -13,8 +13,8 @@
   --titulo: 'Archivo', 'Inter', sans-serif;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body { position: relative; overflow-x: hidden; background: var(--fondo); color: var(--texto); font: 17px/1.55 'Inter', system-ui, sans-serif; }
+html { scroll-behavior: smooth; overflow-x: clip; }
+body { position: relative; overflow-x: clip; background: var(--fondo); color: var(--texto); font: 17px/1.55 'Inter', system-ui, sans-serif; }
 a { color: inherit; }
 img { max-width: 100%; }
 main, .barra, footer { position: relative; z-index: 1; max-width: 940px; margin: 0 auto; padding-inline: 20px; }
@@ -81,7 +81,7 @@ h1 { font-size: clamp(36px, 11vw, 76px); white-space: nowrap; margin: 10px 0 18p
 
 .pistas { list-style: none; border: 1px solid var(--linea); border-radius: 14px; padding: 8px; background: rgba(21, 21, 21, .86); }
 .pista { border-radius: 9px; }
-.pista:hover, .pista:has(.detalle) { background: linear-gradient(180deg, #232327, #1c1c1f); }
+.pista:hover, .pista.activa { background: linear-gradient(180deg, #232327, #1c1c1f); }
 .fila { display: grid; grid-template-columns: 30px 56px minmax(0, 1fr) auto 42px; gap: 14px; align-items: center; padding: 10px 12px; }
 .num { font-size: 13px; color: var(--suave); }
 .fila img { width: 56px; height: 56px; object-fit: cover; border-radius: 6px; }
@@ -92,9 +92,11 @@ h1 { font-size: clamp(36px, 11vw, 76px); white-space: nowrap; margin: 10px 0 18p
 .escuchas { text-align: right; font-weight: 800; font-size: 16px; font-variant-numeric: tabular-nums; }
 .escuchas small { display: block; font: 400 12px 'Inter', sans-serif; color: var(--suave); }
 .play { width: 42px; height: 42px; border-radius: 50%; border: 0; background: #2a2a30; color: #fff; cursor: pointer; }
-.play:hover, .play[aria-expanded="true"] { background: var(--azul); }
+.play:hover, .activa .play { background: var(--azul); }
 .detalle { padding: 2px 12px 16px 56px; }
-.detalle iframe { width: 100%; border: 0; border-radius: 12px; display: block; }
+.detalle iframe { width: 100%; aspect-ratio: 16/9; border: 0; border-radius: 12px; display: block; }
+.avance { height: 4px; background: var(--linea); border-radius: 4px; overflow: hidden; }
+.avance i { display: block; width: 0; height: 100%; background: var(--degradado); }
 .detalle p { font-size: 14px; color: var(--suave); margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
 
 #servicios h2 { text-align: center; }

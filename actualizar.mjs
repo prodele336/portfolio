@@ -64,6 +64,16 @@ async function artista(navegador, id) {
   }
 }
 
+// Muestra de 30 segundos que Spotify publica para su reproductor. Solo se guarda el enlace.
+async function muestra(id) {
+  try {
+    const r = await fetch(`https://open.spotify.com/embed/track/${id}`, { headers: { 'User-Agent': 'Mozilla/5.0' } });
+    return (await r.text()).match(/"audioPreview":\{"url":"(https:[^"]+)"/)?.[1] || null;
+  } catch {
+    return null;
+  }
+}
+
 async function youtube(id) {
   const clave = process.env.YOUTUBE_API_KEY;
   if (clave) {
@@ -154,6 +164,7 @@ async function actualizar() {
         roles: c.roles,
         spotifyId: sp[0]?.id || null,
         youtubeId: yt[0]?.id || null,
+        muestra: sp.length ? (await muestra(sp[0].id)) || previo.canciones.find((x) => x.spotifyId === sp[0].id)?.muestra || null : null,
         spotify: suma(sp),
         youtube: suma(yt),
       };

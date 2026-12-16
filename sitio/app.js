@@ -89,21 +89,66 @@ $('artistas').append(...[...artistas].sort((a, b) => b[1] - a[1]).map(([n]) => e
 // Canciones
 const mayor = Math.max(...D.canciones.map(suma), 1);
 
-function detalle(c) {
-  const src = c.spotifyId
-    ? `https://open.spotify.com/embed/track/${c.spotifyId}`
-    : `https://www.youtube-nocookie.com/embed/${c.youtubeId}`;
-  const reproductor = el('iframe', { src, title: c.titulo, height: c.spotifyId ? 80 : 315, allow: 'autoplay; encrypted-media; fullscreen' });
-  const pie = el('p', {},
-    c.spotifyId && enlace(`Spotify: ${entero.format(c.spotify)}`, `https://open.spotify.com/track/${c.spotifyId}`),
-    c.youtubeId && enlace(`YouTube: ${entero.format(c.youtube)}`, `https://youtu.be/${c.youtubeId}`),
-    el('span', { textContent: c.roles.join(' · ') }));
-  return el('div', { className: 'detalle' }, reproductor, pie);
+// Un solo reproductor para toda la lista. La muestra se pide a Spotify recién al tocar play.
+const audio = new Audio();
+audio.preload = 'none';
+let activa = null; // la pista abierta
+
+function cerrar() {
+  if (!activa) return;
+  audio.pause();
+  activa.li.querySelector('.detalle').remove();
+  activa.li.classList.remove('activa');
+  marcar(false);
+  activa = null;
 }
+
+function marcar(sonando) {
+  if (!activa) return;
+  activa.boton.textContent = sonando ? '❚❚' : '▶';
+  activa.boton.ariaLabel = `${sonando ? 'Pausar' : 'Escuchar'} ${activa.c.titulo}`;
+}
+
+// Si no hay muestra (o falla), suena el video de YouTube.
+function video(c, caja) {
+  const marco = el('iframe', { src: `https://www.youtube-nocookie.com/embed/${c.youtubeId}?autoplay=1&playsinline=1`, title: c.titulo, allow: 'autoplay; encrypted-media; fullscreen' });
+  caja.prepend(marco);
+}
+
+function abrir(pista) {
+  cerrar();
+  const { c, li } = pista;
+  activa = pista;
+  li.classList.add('activa');
+  const pie = el('p', {},
+    c.spotifyId && enlace('Completa en Spotify', `https://open.spotify.com/track/${c.spotifyId}`),
+    c.youtubeId && enlace('Ver en YouTube', `https://youtu.be/${c.youtubeId}`),
+    el('span', { textContent: c.roles.join(' · ') }));
+  const caja = el('div', { className: 'detalle' }, pie);
+  li.append(caja);
+  const sinMuestra = () => {
+    if (activa !== pista || caja.querySelector('iframe')) return;
+    caja.querySelector('.avance')?.remove();
+    marcar(false);
+    if (c.youtubeId) video(c, caja);
+  };
+  if (!c.muestra) return sinMuestra();
+  caja.prepend(el('div', { className: 'avance' }, el('i')));
+  audio.src = c.muestra;
+  audio.onerror = sinMuestra;
+  audio.play().catch((e) => { if (e.name === 'NotSupportedError') sinMuestra(); });
+}
+
+audio.addEventListener('play', () => marcar(true));
+audio.addEventListener('pause', () => marcar(false));
+audio.addEventListener('timeupdate', () => {
+  const barra = activa?.li.querySelector('.avance i');
+  if (barra && audio.duration) barra.style.width = `${(audio.currentTime / audio.duration) * 100}%`;
+});
 
 const pistas = D.canciones.map((c) => {
   const num = el('span', { className: 'num' });
-  const boton = el('button', { className: 'play', textContent: '▶', ariaLabel: `Escuchar ${c.titulo}`, ariaExpanded: 'false' });
+  const boton = el('button', { className: 'play', textContent: '▶', ariaLabel: `Escuchar ${c.titulo}` });
   const nivel = el('i');
   nivel.style.width = `${(suma(c) / mayor) * 100}%`;
   const li = el('li', { className: 'pista' },
@@ -116,17 +161,13 @@ const pistas = D.canciones.map((c) => {
         el('div', { className: 'nivel' }, nivel)),
       el('div', { className: 'escuchas', title: entero.format(suma(c)) }, corto.format(suma(c)), el('small', { textContent: c.fecha.slice(0, 4) })),
       boton));
+  const pista = { c, li, num, boton };
   boton.addEventListener('click', () => {
-    const abierto = li.querySelector('.detalle');
-    // Un solo reproductor abierto a la vez.
-    document.querySelectorAll('.detalle').forEach((d) => d.remove());
-    document.querySelectorAll('.play').forEach((b) => { b.ariaExpanded = 'false'; b.textContent = '▶'; });
-    if (abierto) return;
-    li.append(detalle(c));
-    boton.ariaExpanded = 'true';
-    boton.textContent = '✕';
+    if (activa !== pista) return abrir(pista);
+    if (!c.muestra || li.querySelector('iframe')) return cerrar();
+    if (audio.paused) audio.play(); else audio.pause();
   });
-  return { c, li, num };
+  return pista;
 });
 
 function ordenar(por) {

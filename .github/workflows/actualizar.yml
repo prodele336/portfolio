@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.pages.outputs.page_url }}
+      url: ${{ steps.pages.outputs.page_url || steps.pages2.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -40,5 +40,17 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: sitio
+      # GitHub a veces no encuentra el paquete recién subido: se reintenta dos veces.
       - uses: actions/deploy-pages@v4
         id: pages
+        continue-on-error: true
+      - if: steps.pages.outcome == 'failure'
+        run: sleep 90
+      - uses: actions/deploy-pages@v4
+        id: pages2
+        if: steps.pages.outcome == 'failure'
+        continue-on-error: true
+      - if: steps.pages2.outcome == 'failure'
+        run: sleep 240
+      - uses: actions/deploy-pages@v4
+        if: steps.pages2.outcome == 'failure'

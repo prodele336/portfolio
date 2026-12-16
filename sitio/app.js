@@ -61,6 +61,8 @@ if (primero && recientes.length > 1 && primero.canciones === D.canciones.length 
 }
 $('cifras').append(...cifras);
 
+$('prueba').append(el('strong', { textContent: `+${Math.floor(total / 1e6)} M` }), el('span', { textContent: 'reproducciones en temas que trabajé' }));
+
 // Animación del total
 const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 $('total').textContent = entero.format(total);
@@ -172,10 +174,14 @@ const pistas = D.canciones.map((c) => {
   return pista;
 });
 
+const destacadas = [...pistas].sort((a, b) => suma(b.c) - suma(a.c)).slice(0, 3);
+$('destacados').append(...destacadas.map((p) => p.li));
+const resto = pistas.filter((p) => !destacadas.includes(p));
+
 function ordenar(por) {
-  pistas.sort((a, b) => (por === 'fecha' ? b.c.fecha.localeCompare(a.c.fecha) : suma(b.c) - suma(a.c)));
-  pistas.forEach((p, i) => (p.num.textContent = String(i + 1).padStart(2, '0')));
-  $('pistas').append(...pistas.map((p) => p.li));
+  resto.sort((a, b) => (por === 'fecha' ? b.c.fecha.localeCompare(a.c.fecha) : suma(b.c) - suma(a.c)));
+  resto.forEach((p, i) => (p.num.textContent = String(i + 4).padStart(2, '0')));
+  $('pistas').append(...resto.map((p) => p.li));
   document.querySelectorAll('[data-orden]').forEach((b) => (b.ariaPressed = String(b.dataset.orden === por)));
 }
 document.querySelectorAll('[data-orden]').forEach((b) => b.addEventListener('click', () => ordenar(b.dataset.orden)));
@@ -183,6 +189,12 @@ ordenar('escuchas');
 
 const fecha = D.actualizado ? new Date(D.actualizado).toLocaleDateString('es-AR', { day: 'numeric', month: 'numeric', year: 'numeric' }) : '';
 $('pie').textContent = fecha ? `Spotify y YouTube · al ${fecha}` : P.nombre;
+
+// Pasos y reseñas
+$('listaPasos').append(...P.pasos.map((p) => el('li', {}, el('strong', { textContent: p.titulo }), el('span', { textContent: p.texto }))));
+$('listaResenas').append(...P.resenas.map((r) => el('figure', {},
+  el('blockquote', { textContent: `“${r.texto}”` }),
+  el('figcaption', {}, el('strong', { textContent: r.nombre }), enlace(`@${r.usuario}`, `https://www.instagram.com/${r.usuario}/`)))));
 
 // Servicios
 $('listaServicios').append(...P.servicios.map((s) => el('article', { className: 'servicio' },

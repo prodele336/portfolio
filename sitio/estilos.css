@@ -73,10 +73,9 @@ h2, .servicio h3 { text-wrap: balance; }
 #grafico polyline { fill: none; stroke: var(--celeste); stroke-width: 2; vector-effect: non-scaling-stroke; }
 
 .creditos { text-align: center; }
-.creditos ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; list-style: none; margin-top: 26px; }
-.creditos li { display: flex; align-items: center; gap: 10px; border: 1px solid var(--linea); border-radius: 999px; padding: 9px 18px; font-size: 15px; color: #d6d5de; background: var(--panel); }
-.creditos li.con-foto { padding-left: 8px; font-weight: 600; color: var(--texto); }
-.creditos li img { width: 44px; height: 44px; border-radius: 50%; object-fit: cover; }
+.creditos ul { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px; list-style: none; margin-top: 26px; }
+.creditos li { display: flex; flex-direction: column; align-items: center; gap: 9px; padding: 14px 6px; border: 1px solid var(--linea); border-radius: 12px; background: var(--panel); font-size: 13px; font-weight: 600; line-height: 1.3; text-wrap: balance; }
+.creditos li img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; }
 
 .encabezado { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 22px; }
 .orden { display: flex; gap: 4px; padding: 4px; border: 1px solid var(--linea); border-radius: 11px; }
@@ -103,6 +102,35 @@ h2, .servicio h3 { text-wrap: balance; }
 .avance i { display: block; width: 0; height: 100%; background: var(--degradado); }
 .detalle p { font-size: 14px; color: var(--suave); margin-top: 10px; display: flex; flex-wrap: wrap; gap: 8px 18px; }
 
+.destacados { list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-bottom: 14px; align-items: start; }
+.destacados .pista { background: rgba(21, 21, 21, .86); border: 1px solid var(--linea); border-radius: 14px; }
+.destacados .pista.activa { border-color: var(--azul); }
+.destacados .fila { grid-template-columns: minmax(0, 1fr) 42px; grid-template-areas: 'tapa tapa' 'info info' 'cifra play'; gap: 10px; padding: 12px; }
+.destacados .num, .destacados .nivel { display: none; }
+.destacados .fila img { grid-area: tapa; width: 100%; height: auto; aspect-ratio: 1; border-radius: 9px; }
+.destacados .info { grid-area: info; }
+.destacados .info strong, .destacados .info span { white-space: normal; line-height: 1.3; }
+.destacados .escuchas { grid-area: cifra; align-self: center; text-align: left; font-size: 22px; color: var(--celeste); }
+.destacados .play { grid-area: play; }
+.destacados .detalle { padding: 0 12px 14px; }
+
+.prueba { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 10px; margin: -4px 0 16px; }
+.prueba strong { font: 900 32px/1.2 var(--titulo); font-stretch: 125%; color: var(--celeste); }
+.prueba span { font-size: 14px; color: var(--suave); }
+
+.pasos, .resenas { text-align: center; }
+.pasos ol { list-style: none; counter-reset: paso; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+.pasos li { counter-increment: paso; padding: 24px 18px; border: 1px solid var(--linea); border-radius: 14px; background: rgba(21, 21, 21, .86); }
+.pasos li::before { content: counter(paso); display: grid; place-items: center; width: 36px; height: 36px; margin: 0 auto 14px; border-radius: 50%; background: var(--azul); font-weight: 700; }
+.pasos strong { display: block; }
+.pasos span { display: block; margin-top: 6px; font-size: 14px; color: var(--suave); text-wrap: balance; }
+
+#listaResenas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
+#listaResenas figure { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; padding: 24px 20px; border: 1px solid var(--linea); border-radius: 14px; background: rgba(21, 21, 21, .86); text-align: left; }
+#listaResenas blockquote { font-size: 15px; text-wrap: pretty; }
+#listaResenas figcaption strong { display: block; }
+#listaResenas figcaption a { font-size: 13px; color: var(--celeste); text-decoration: none; }
+
 #servicios h2 { text-align: center; }
 .servicios { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
 .servicio { background: rgba(21, 21, 21, .86); border: 1px solid var(--linea); border-radius: 14px; padding: 26px 20px; }
@@ -128,9 +156,10 @@ footer { padding-block: 24px 44px; border-top: 1px solid var(--linea); font-size
 /* Una sola columna: celular y tablet en vertical */
 @media (max-width: 860px) {
   .portada { grid-template-columns: minmax(0, 1fr); gap: 28px; padding-top: 16px; }
-  .foto { aspect-ratio: 4/3; object-position: center 22%; order: -1; max-height: 460px; }
+  .foto { aspect-ratio: 16/10; object-position: center 22%; order: -1; max-height: 340px; }
   h1 { font-size: min(76px, 11vw); }
-  .servicios { grid-template-columns: minmax(0, 1fr); }
+  .servicios, .pasos ol, #listaResenas { grid-template-columns: minmax(0, 1fr); }
+  .creditos ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .cierre br { display: inline; }
   .flota { display: none; }
 }
@@ -147,6 +176,13 @@ footer { padding-block: 24px 44px; border-top: 1px solid var(--linea); font-size
   .cierre h2 { font-size: clamp(20px, 6.4vw, 34px); line-height: 1.4; }
   .cierre .boton { padding-inline: 20px; }
   .pistas { padding: 4px; }
+  .creditos ul { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+  .destacados { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .destacados .pista:first-child { grid-column: 1 / -1; }
+  .destacados .fila { padding: 9px; }
+  .destacados .pista:not(:first-child) .escuchas { font-size: 16px; }
+  .destacados .escuchas small { display: none; }
+  .pasos li { padding: 18px 16px; }
   /* El título usa todo el ancho; las reproducciones pasan debajo */
   .fila { grid-template-columns: 48px minmax(0, 1fr) 40px; grid-template-areas: 'tapa info play' 'tapa cifra play'; gap: 3px 10px; padding: 10px 7px; }
   .num, .nivel { display: none; }

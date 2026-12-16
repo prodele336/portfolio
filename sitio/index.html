@@ -5,6 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Prod Ele · Productor musical</title>
   <meta name="description" content="Portfolio de Prod Ele, productor musical de Buenos Aires: canciones, reproducciones y servicios.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Prod Ele · Productor musical">
+  <meta property="og:description" content="Escuchá los temas que trabajé y armemos el tuyo.">
+  <meta property="og:url" content="https://prodele336.github.io/portfolio/">
+  <meta property="og:image" content="https://prodele336.github.io/portfolio/img/compartir.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Las fuentes se cargan sin frenar la primera vista -->
@@ -32,6 +40,7 @@
       <div>
         <p class="sobre" id="sobre"></p>
         <h1 id="nombre"></h1>
+        <p class="prueba" id="prueba"></p>
         <p class="intro" id="intro"></p>
         <div class="enlaces">
           <a class="boton" href="#canciones">▶ Escuchar mis temas</a>
@@ -65,12 +74,23 @@
           <button data-orden="fecha" aria-pressed="false">Más nuevas</button>
         </div>
       </div>
+      <ol class="destacados" id="destacados"></ol>
       <ol class="pistas" id="pistas"></ol>
+    </section>
+
+    <section class="pasos">
+      <h2>Cómo trabajamos</h2>
+      <ol id="listaPasos"></ol>
     </section>
 
     <section id="servicios">
       <h2>Servicios</h2>
       <div class="servicios" id="listaServicios"></div>
+    </section>
+
+    <section class="resenas">
+      <h2>Lo que dicen</h2>
+      <div id="listaResenas"></div>
     </section>
 
     <section class="redes" id="redes">

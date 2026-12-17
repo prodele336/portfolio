@@ -13,7 +13,7 @@ function el(etiqueta, props = {}, ...hijos) {
 }
 const enlace = (texto, href, className) => el('a', { textContent: texto, href, className: className || '', target: '_blank', rel: 'noopener' });
 
-$('sobre').append(el('span', { textContent: P.titular }), el('span', { textContent: P.ubicacion }));
+$('sobre').replaceChildren(el('span', { textContent: P.titular }), el('span', { textContent: P.ubicacion }));
 // Spotify ofrece cada imagen en varios tamaños: pedimos el que se ve, no el de 640 px.
 const chica = (u) => u.replace('ab67616d0000b273', 'ab67616d00001e02').replace('ab6761610000e5eb', 'ab6761610000f178');
 $('nombre').textContent = P.nombre;
@@ -62,7 +62,7 @@ if (primero && recientes.length > 1 && Date.now() - new Date(primero.dia) >= 7 *
 }
 $('cifras').append(...cifras);
 
-$('prueba').append(el('strong', { textContent: `+${Math.floor(total / 1e6)} M` }), el('span', { textContent: 'reproducciones en temas que trabajé' }));
+$('prueba').replaceChildren(el('strong', { textContent: `+${Math.floor(total / 1e6)} M` }), el('span', { textContent: 'reproducciones en temas que trabajé' }));
 
 // Total como contador mecánico: cada dígito es una columna que rueda hasta su número.
 const texto = entero.format(total);

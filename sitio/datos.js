@@ -1,6 +1,6 @@
 // Generado por actualizar.mjs: no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T00:14:35.135Z",
+ "actualizado": "2026-12-17T00:19:12.164Z",
  "canciones": [
   {
    "titulo": "Se Fue Viral",
@@ -17,7 +17,7 @@ window.DATOS = {
    "youtubeId": "zc5U2KFCqW4",
    "muestra": "https://p.scdn.co/mp3-preview/a8d3ec06d723badc818613b8a96e34dc96566291",
    "spotify": 33253615,
-   "youtube": 91868219
+   "youtube": 91868293
   },
   {
    "titulo": "Party de Gangsters",
@@ -34,7 +34,7 @@ window.DATOS = {
    "youtubeId": "il4CDATjYkw",
    "muestra": "https://p.scdn.co/mp3-preview/c8b31d2844bddeb6bb0426ee4d39ff6d9eca1072",
    "spotify": 6290784,
-   "youtube": 44560999
+   "youtube": 44561062
   },
   {
    "titulo": "Amor Fugaz",
@@ -51,7 +51,7 @@ window.DATOS = {
    "youtubeId": "LFprqiYMlEM",
    "muestra": "https://p.scdn.co/mp3-preview/90a5ae1bc8454ecdea1c85f23b9aeab44c60f04c",
    "spotify": 29720393,
-   "youtube": 11699691
+   "youtube": 11699736
   },
   {
    "titulo": "Boomerang",
@@ -68,7 +68,7 @@ window.DATOS = {
    "youtubeId": "nWz54k0uShQ",
    "muestra": "https://p.scdn.co/mp3-preview/b3caf1d4241b0249d86f34e6c68cc0edcc757ca6",
    "spotify": 18049942,
-   "youtube": 3917883
+   "youtube": 3917897
   },
   {
    "titulo": "2 Extraños",
@@ -85,7 +85,7 @@ window.DATOS = {
    "youtubeId": "uIZdjB9Gn0I",
    "muestra": "https://p.scdn.co/mp3-preview/2cd3d5b59020bb81a0677991df94671b326f64a5",
    "spotify": 2646154,
-   "youtube": 798429
+   "youtube": 798453
   },
   {
    "titulo": "Welcome to Cumbia",
@@ -102,7 +102,7 @@ window.DATOS = {
    "youtubeId": "ZgRGKwNOmwI",
    "muestra": "https://p.scdn.co/mp3-preview/d649ef66f1aed4a2c7b6799e871bccc1ee1e4b5a",
    "spotify": 2074319,
-   "youtube": 61444
+   "youtube": 61454
   },
   {
    "titulo": "Fumo 420",
@@ -119,7 +119,7 @@ window.DATOS = {
    "youtubeId": "k9P23XudPpM",
    "muestra": "https://p.scdn.co/mp3-preview/d341b0a857dd6945a08fd20c304e23017cfd0b49",
    "spotify": 681807,
-   "youtube": 2231573
+   "youtube": 2231587
   },
   {
    "titulo": "Brindo",
@@ -153,7 +153,7 @@ window.DATOS = {
    "youtubeId": "Quit2XGcErA",
    "muestra": "https://p.scdn.co/mp3-preview/b345cd945b9bd647c3d7caf664605f6a518b8b04",
    "spotify": 1544329,
-   "youtube": 343242
+   "youtube": 343260
   },
   {
    "titulo": "Me Niego A Soltar",
@@ -170,7 +170,7 @@ window.DATOS = {
    "youtubeId": "JnnlSG2m54A",
    "muestra": "https://p.scdn.co/mp3-preview/cc29529bae0f0f199896fbc64124eae4c3b46ac2",
    "spotify": 3508976,
-   "youtube": 290119
+   "youtube": 290191
   },
   {
    "titulo": "Coincidir",
@@ -187,7 +187,7 @@ window.DATOS = {
    "youtubeId": "YVkShZbhoNU",
    "muestra": "https://p.scdn.co/mp3-preview/187ba98b11214c35da939409f69a324e3b976113",
    "spotify": 1439174,
-   "youtube": 440974
+   "youtube": 440932
   },
   {
    "titulo": "OTRA RONDA",
@@ -204,7 +204,7 @@ window.DATOS = {
    "youtubeId": "S8VJmMLBbq0",
    "muestra": "https://p.scdn.co/mp3-preview/9efa932495120a3268a3b556913dd530d009268d",
    "spotify": 32910,
-   "youtube": 15512
+   "youtube": 15525
   },
   {
    "titulo": "TE AMO",
@@ -221,7 +221,7 @@ window.DATOS = {
    "youtubeId": "a6tPTsGBgco",
    "muestra": "https://p.scdn.co/mp3-preview/a5fa28877b4e32d25d741021d2402a190dfabf42",
    "spotify": 122685,
-   "youtube": 149165
+   "youtube": 149212
   },
   {
    "titulo": "MORE",
@@ -238,7 +238,7 @@ window.DATOS = {
    "youtubeId": "Nu-iUkPdqs0",
    "muestra": "https://p.scdn.co/mp3-preview/0082f96650a700eb73b56c7b70237528f8003641",
    "spotify": 94516,
-   "youtube": 174933
+   "youtube": 174960
   },
   {
    "titulo": "PARA VOLVER",
@@ -255,7 +255,7 @@ window.DATOS = {
    "youtubeId": "omoPTV6z3VM",
    "muestra": "https://p.scdn.co/mp3-preview/0b19774cc2ad7b21802ec9e60ea8997b9bf98670",
    "spotify": 944709,
-   "youtube": 636746
+   "youtube": 636755
   },
   {
    "titulo": "SE ROBÓ MI CORAZÓN",
@@ -272,7 +272,7 @@ window.DATOS = {
    "youtubeId": "SxXnCW98T10",
    "muestra": "https://p.scdn.co/mp3-preview/7537cbca689bf6c3ff7b0166edc95db8e60aa37d",
    "spotify": 1830731,
-   "youtube": 870573
+   "youtube": 870596
   },
   {
    "titulo": "Na´de Dramas",
@@ -289,7 +289,7 @@ window.DATOS = {
    "youtubeId": "iCQU-RdEblQ",
    "muestra": "https://p.scdn.co/mp3-preview/3a930f6afa85a5bc84761cbc335bff53d2fe187d",
    "spotify": 895720,
-   "youtube": 355868
+   "youtube": 355898
   },
   {
    "titulo": "ME CANSE DE BUSCARTE",
@@ -306,7 +306,7 @@ window.DATOS = {
    "youtubeId": "2FvBrDjrNL4",
    "muestra": "https://p.scdn.co/mp3-preview/a9eb1f48f62976939bb8594479273eb69be98cdd",
    "spotify": 560780,
-   "youtube": 353300
+   "youtube": 353337
   },
   {
    "titulo": "Disculpa Ma",
@@ -323,7 +323,7 @@ window.DATOS = {
    "youtubeId": "b_5bpBKZ9R0",
    "muestra": "https://p.scdn.co/mp3-preview/662a937dbc5e557917970b6aa1edb7815206afe9",
    "spotify": 375253,
-   "youtube": 584507
+   "youtube": 584509
   }
  ],
  "fotos": {
@@ -353,7 +353,7 @@ window.DATOS = {
   },
   {
    "dia": "2026-12-17",
-   "total": 265094613,
+   "total": 265095093,
    "canciones": 19
   }
  ],
@@ -370,10 +370,10 @@ window.DATOS = {
    "n": 33253615
   },
   "yt:zc5U2KFCqW4": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 91868219
+   "titulo": "SE FUE VIRAL - The La Planta x ROZE (Video Oficial)",
+   "canal": "The La Planta",
+   "fecha": "2023-05-04",
+   "n": 91868293
   },
   "sp:4uBFS0dpTUyZEGrjEGfZcs": {
    "titulo": "Party de Gangsters",
@@ -387,10 +387,10 @@ window.DATOS = {
    "n": 6290784
   },
   "yt:il4CDATjYkw": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 44560999
+   "titulo": "GONZALO NAWEL x CALLEJERO FINO -  Party de Gangsters (Video Oficial)",
+   "canal": "Gonzalo Nawel",
+   "fecha": "2022-08-18",
+   "n": 44561062
   },
   "sp:5udFc94o8893fQQ6NZR1Aj": {
    "titulo": "Amor Fugaz",
@@ -405,10 +405,10 @@ window.DATOS = {
    "n": 29720393
   },
   "yt:LFprqiYMlEM": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 11699691
+   "titulo": "Amigo de Artistas - Amor Fugaz (Visualizer)",
+   "canal": "Amigo de Artistas",
+   "fecha": "2024-08-01",
+   "n": 11699736
   },
   "sp:7MdclwUP8MRh92aWSrkjrw": {
    "titulo": "Boomerang",
@@ -423,10 +423,10 @@ window.DATOS = {
    "n": 18049942
   },
   "yt:nWz54k0uShQ": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 3917883
+   "titulo": "Amigo de Artistas - Boomerang  (V.I.C. & godie.)",
+   "canal": "Amigo de Artistas",
+   "fecha": "2024-05-17",
+   "n": 3917897
   },
   "sp:71B22Wm5gCPZirOHlG2pR0": {
    "titulo": "2 Extraños",
@@ -441,10 +441,10 @@ window.DATOS = {
    "n": 2646154
   },
   "yt:uIZdjB9Gn0I": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 798429
+   "titulo": "Amigo de Artistas - 2 Extraños (Visualizer)",
+   "canal": "Amigo de Artistas",
+   "fecha": "2024-11-14",
+   "n": 798453
   },
   "sp:4QH1EPLR9SSofMDfyyOHQr": {
    "titulo": "Welcome to Cumbia",
@@ -459,10 +459,10 @@ window.DATOS = {
    "n": 2074319
   },
   "yt:ZgRGKwNOmwI": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 61444
+   "titulo": "Amigo de Artistas - Welcome to Cumbia (V.I.C. & godie.)",
+   "canal": "Amigo de Artistas",
+   "fecha": "2024-05-17",
+   "n": 61454
   },
   "sp:2G3SjypscY2BrVQWKcckau": {
    "titulo": "Fumo 420",
@@ -475,10 +475,10 @@ window.DATOS = {
    "n": 681807
   },
   "yt:k9P23XudPpM": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 2231573
+   "titulo": "FUMO 420 x Kaleb Di Masi ❌ (By GZ Produce)",
+   "canal": "KALEB DI MASI",
+   "fecha": "2021-03-12",
+   "n": 2231587
   },
   "sp:2PUU09IIUDxSNtg5mMB4up": {
    "titulo": "Brindo",
@@ -504,10 +504,10 @@ window.DATOS = {
    "n": 1544329
   },
   "yt:Quit2XGcErA": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 343242
+   "titulo": "Amigo de Artistas - Solo Amigos (Visualizer)",
+   "canal": "Amigo de Artistas",
+   "fecha": "2025-05-23",
+   "n": 343260
   },
   "sp:5xnQiCKwKZ4MkNYk311AuL": {
    "titulo": "Me Niego A Soltar",
@@ -521,10 +521,10 @@ window.DATOS = {
    "n": 3508976
   },
   "yt:JnnlSG2m54A": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 290119
+   "titulo": "Amigo de Artistas - Me Niego A Soltar (Video Oficial)",
+   "canal": "Amigo de Artistas",
+   "fecha": "2026-03-12",
+   "n": 290191
   },
   "sp:6nhwpEdpzmTe1OzYOZBBuY": {
    "titulo": "Coincidir",
@@ -538,10 +538,10 @@ window.DATOS = {
    "n": 1439174
   },
   "yt:YVkShZbhoNU": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 440974
+   "titulo": "Amigo de Artistas & Nuke - Coincidir (Video Oficial)",
+   "canal": "Amigo de Artistas",
+   "fecha": "2026-05-21",
+   "n": 440932
   },
   "sp:21yGsXEd52QIoKSzEeP2gt": {
    "titulo": "OTRA RONDA",
@@ -556,10 +556,10 @@ window.DATOS = {
    "n": 32910
   },
   "yt:S8VJmMLBbq0": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 15512
+   "titulo": "OTRA RONDA - HERNY ( Prod. Ele )",
+   "canal": "HERNY",
+   "fecha": "2026-09-25",
+   "n": 15525
   },
   "sp:7ngqoExmEfncD2Er9RPr6M": {
    "titulo": "TE AMO",
@@ -574,16 +574,16 @@ window.DATOS = {
    "n": 122685
   },
   "yt:a6tPTsGBgco": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 88927
+   "titulo": "TE AMO - HERNY ( Prod. Ele )",
+   "canal": "HERNY",
+   "fecha": "2026-08-21",
+   "n": 88955
   },
   "yt:n3CBm1Hzm4o": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 60238
+   "titulo": "TE AMO",
+   "canal": "HERNY - Topic",
+   "fecha": "2026-08-20",
+   "n": 60257
   },
   "sp:4HvayXqJgswULJVVBWbPE2": {
    "titulo": "MORE",
@@ -598,16 +598,16 @@ window.DATOS = {
    "n": 94516
   },
   "yt:Nu-iUkPdqs0": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 123095
+   "titulo": "MORE - HERNY (Prod. TomyDj x Ele336)",
+   "canal": "HERNY",
+   "fecha": "2026-06-18",
+   "n": 123103
   },
   "yt:O5ia6emsBSs": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 51838
+   "titulo": "MORE",
+   "canal": "HERNY - Topic",
+   "fecha": "2026-06-25",
+   "n": 51857
   },
   "sp:1pK3qNX56TE2FGkhQcBJIz": {
    "titulo": "PARA VOLVER",
@@ -621,16 +621,16 @@ window.DATOS = {
    "n": 944709
   },
   "yt:omoPTV6z3VM": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 355967
+   "titulo": "PARA VOLVER ( Quisiera decirte ) - HERNY Prod. Ele336",
+   "canal": "HERNY",
+   "fecha": "2026-05-08",
+   "n": 355946
   },
   "yt:Bn8fSpGtjCo": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 280779
+   "titulo": "PARA VOLVER (feat. Prod. Ele 336)",
+   "canal": "HERNY - Topic",
+   "fecha": "2026-05-07",
+   "n": 280809
   },
   "sp:4Tw4rZT40cszJqWAUGhcMn": {
    "titulo": "SE ROBÓ MI CORAZÓN",
@@ -644,16 +644,16 @@ window.DATOS = {
    "n": 1830731
   },
   "yt:SxXnCW98T10": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 471670
+   "titulo": "SE ROBÓ MI CORAZÓN - HERNY ( Prod. Ele336 )",
+   "canal": "HERNY",
+   "fecha": "2026-04-17",
+   "n": 471671
   },
   "yt:-WyMPanou4k": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 398903
+   "titulo": "SE ROBÓ MI CORAZÓN (feat. Prod. Ele 336)",
+   "canal": "HERNY - Topic",
+   "fecha": "2026-04-16",
+   "n": 398925
   },
   "sp:7yPgG1zEu1WRxDlaJKYnRo": {
    "titulo": "Na´de Dramas",
@@ -667,16 +667,16 @@ window.DATOS = {
    "n": 895720
   },
   "yt:iCQU-RdEblQ": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 139544
+   "titulo": "NA´ DE DRAMAS - HERNY ( Prod. Ele336 )",
+   "canal": "HERNY",
+   "fecha": "2026-03-20",
+   "n": 139569
   },
   "yt:nLGHegqmLBc": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 216324
+   "titulo": "Na´de Dramas (feat. Prod. Ele 336)",
+   "canal": "HERNY - Topic",
+   "fecha": "2026-03-20",
+   "n": 216329
   },
   "sp:2j3WSoUvwCPC307gzU0POO": {
    "titulo": "ME CANSE DE BUSCARTE",
@@ -690,16 +690,16 @@ window.DATOS = {
    "n": 560780
   },
   "yt:2FvBrDjrNL4": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 106644
+   "titulo": "ME CANSE DE BUSCARTE - HERNY ( Prod. Ele336 )",
+   "canal": "HERNY",
+   "fecha": "2026-01-24",
+   "n": 106653
   },
   "yt:ZR5UGDBKuDg": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 246656
+   "titulo": "ME CANSE DE BUSCARTE (feat. Prod. Ele 336)",
+   "canal": "HERNY - Topic",
+   "fecha": "2026-01-22",
+   "n": 246684
   },
   "sp:73JDXlfnsNPoNlD4vpPuak": {
    "titulo": "Disculpa Ma",
@@ -712,10 +712,10 @@ window.DATOS = {
    "n": 375253
   },
   "yt:b_5bpBKZ9R0": {
-   "titulo": "",
-   "canal": "",
-   "fecha": "",
-   "n": 584507
+   "titulo": "Klim - DISCULPA MA' (Video Oficial)",
+   "canal": "Klim",
+   "fecha": "2025-02-14",
+   "n": 584509
   }
  }
 };

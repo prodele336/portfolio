@@ -193,8 +193,13 @@ $('pie').textContent = fecha ? `Spotify y YouTube · al ${fecha}` : P.nombre;
 // Pasos y reseñas
 $('listaPasos').append(...P.pasos.map((p) => el('li', {}, el('strong', { textContent: p.titulo }), el('span', { textContent: p.texto }))));
 $('listaResenas').append(...P.resenas.map((r) => el('figure', {},
-  el('blockquote', { textContent: `“${r.texto}”` }),
-  el('figcaption', {}, el('strong', { textContent: r.nombre }), enlace(`@${r.usuario}`, `https://www.instagram.com/${r.usuario}/`)))));
+  el('figcaption', {},
+    // Con foto en perfil.js se muestra la foto; si no, la inicial.
+    r.foto ? el('img', { className: 'avatar', src: r.foto, alt: '', loading: 'lazy', width: 48, height: 48 })
+      : el('span', { className: 'avatar', textContent: r.nombre[0], ariaHidden: 'true' }),
+    el('div', {}, el('strong', { textContent: r.nombre }), enlace(`@${r.usuario}`, `https://www.instagram.com/${r.usuario}/`))),
+  el('p', { className: 'estrellas', textContent: '★★★★★', role: 'img', ariaLabel: '5 de 5 estrellas' }),
+  el('blockquote', { textContent: `“${r.texto}”` }))));
 
 // Servicios
 $('listaServicios').append(...P.servicios.map((s) => el('article', { className: 'servicio' },

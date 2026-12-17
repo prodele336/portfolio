@@ -30,10 +30,11 @@ mark { background: var(--degradado); color: #fff; border-radius: 4px; padding: 0
 .humo.arriba { top: 0; }
 .humo.abajo { bottom: 0; height: 620px; opacity: .7; }
 .humo video { width: 100%; height: 100%; object-fit: cover; }
-.flota { height: auto; position: absolute; z-index: -1; pointer-events: none; opacity: .65; animation: flotar 7s ease-in-out infinite alternate; }
-.audifonos { width: 340px; top: 1000px; right: calc(100% - 90px); }
-.nota { width: 210px; top: 1500px; left: calc(100% - 50px); animation-delay: -3s; }
-@keyframes flotar { to { transform: translateY(-22px) rotate(4deg); } }
+.flota { height: auto; max-width: none; position: absolute; z-index: -1; pointer-events: none; opacity: .2; animation: 31s ease-in-out infinite; }
+.audifonos { width: 760px; top: 800px; left: calc(50% - 990px); filter: blur(3px); animation-name: flotar-audifonos; }
+.nota { width: 440px; top: 1500px; left: calc(50% + 290px); filter: blur(5px); animation-name: flotar-nota; }
+@keyframes flotar-audifonos { 0%, 100% { transform: translateY(-250px) rotate(5deg); } 50% { transform: translateY(60px) rotate(-25deg); } }
+@keyframes flotar-nota { 0%, 100% { transform: translateY(-150px) rotate(5deg); } 50% { transform: translateY(60px) rotate(-25deg); } }
 
 .barra { display: flex; justify-content: space-between; align-items: center; padding-block: 24px; }
 .logo { display: block; height: 34px; width: auto; }
@@ -201,7 +202,8 @@ footer { padding-block: 24px 44px; border-top: 1px solid var(--linea); font-size
   .ruta i::after { right: -5.5px; bottom: -7px; }
   .creditos ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .cierre br { display: inline; }
-  .flota { display: none; }
+  .audifonos { width: 440px; left: -220px; }
+  .nota { width: 260px; left: auto; right: -110px; }
 }
 @media (max-width: 720px) {
   nav a:not(.boton) { display: none; }
@@ -237,7 +239,7 @@ footer { padding-block: 24px 44px; border-top: 1px solid var(--linea); font-size
   .play { grid-area: play; width: 40px; height: 40px; }
   .detalle { padding-inline: 7px; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .flota { animation: none; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media (max-width: 340px) {
   .total { font-size: 27px; }
   #listaRedes { grid-template-columns: minmax(0, 1fr); }

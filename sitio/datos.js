@@ -1,6 +1,6 @@
 // Generado por actualizar.mjs: no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-17T00:34:01.605Z",
+ "actualizado": "2026-12-17T00:36:30.923Z",
  "canciones": [
   {
    "titulo": "Se Fue Viral",
@@ -34,7 +34,7 @@ window.DATOS = {
    "youtubeId": "il4CDATjYkw",
    "muestra": "https://p.scdn.co/mp3-preview/c8b31d2844bddeb6bb0426ee4d39ff6d9eca1072",
    "spotify": 6290784,
-   "youtube": 44561392
+   "youtube": 44561501
   },
   {
    "titulo": "Amor Fugaz",
@@ -353,7 +353,7 @@ window.DATOS = {
   },
   {
    "dia": "2026-12-17",
-   "total": 265096133,
+   "total": 265096242,
    "canciones": 19
   }
  ],
@@ -390,7 +390,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 44561392
+   "n": 44561501
   },
   "sp:5udFc94o8893fQQ6NZR1Aj": {
    "titulo": "Amor Fugaz",

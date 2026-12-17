@@ -22,9 +22,9 @@ window.PERFIL = {
     { titulo: 'Recibís tu tema', texto: 'Listo para publicar, con revisiones incluidas.' },
   ],
   resenas: [
-    { nombre: 'Mati', usuario: 'matiixil', texto: 'Es un placer trabajar contigo hermano, súper bueno el sonido y muy atento' },
-    { nombre: 'Michigal', usuario: 'michiigal', texto: 'Mis temas quedaron como los tenía en mente, una locura! eres un productor excelente' },
-    { nombre: 'Gaby', usuario: 'gaby_riboldii', texto: 'Sos un genio amigo, las voces quedaron joya! y siempre atento a los cambios que pedía' },
+    { nombre: 'Mati', usuario: 'matiixil', foto: 'img/resenas/matiixil.jpg', texto: 'Es un placer trabajar contigo hermano, súper bueno el sonido y muy atento' },
+    { nombre: 'Michigal', usuario: 'michiigal', foto: 'img/resenas/michiigal.jpg', texto: 'Mis temas quedaron como los tenía en mente, una locura! eres un productor excelente' },
+    { nombre: 'Gaby', usuario: 'gaby_riboldii', foto: 'img/resenas/gaby_riboldii.jpg', texto: 'Sos un genio amigo, las voces quedaron joya! y siempre atento a los cambios que pedía' },
   ],
   // Nombres que sos vos: no aparecen en "Trabajé con".
   alias: ['Prod Ele', 'ELE', 'Prod. ELE 336'],

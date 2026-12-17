@@ -50,7 +50,8 @@ const hace30 = new Date(Date.now() - 30 * 864e5).toISOString().slice(0, 10);
 const recientes = D.historial.filter((h) => h.dia >= hace30);
 const primero = recientes[0];
 // Solo si no cambió el número de canciones: agregar una no es "crecer".
-if (primero && recientes.length > 1 && primero.canciones === D.canciones.length && total > primero.total) {
+// Recién con una semana de historial el dato de crecimiento dice algo.
+if (primero && recientes.length > 1 && Date.now() - new Date(primero.dia) >= 7 * 864e5 && primero.canciones === D.canciones.length && total > primero.total) {
   const dias = Math.round((Date.now() - new Date(primero.dia)) / 864e5);
   cifras.push(cifra(`Últimos ${dias} días`, `+${corto.format(total - primero.total)}`));
   const min = Math.min(...recientes.map((h) => h.total));
@@ -63,17 +64,45 @@ $('cifras').append(...cifras);
 
 $('prueba').append(el('strong', { textContent: `+${Math.floor(total / 1e6)} M` }), el('span', { textContent: 'reproducciones en temas que trabajé' }));
 
-// Animación del total
-const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
-$('total').textContent = entero.format(total);
-if (!sinMovimiento) {
+// Total como contador mecánico: cada dígito es una columna que rueda hasta su número.
+const texto = entero.format(total);
+const marcador = $('total');
+marcador.setAttribute('role', 'img');
+marcador.setAttribute('aria-label', texto);
+const columnas = [];
+marcador.replaceChildren(...[...texto].map((ch) => {
+  if (!/\d/.test(ch)) return el('span', { textContent: ch, ariaHidden: 'true' });
+  const columna = el('i', {}, ...Array.from({ length: 20 }, (_, n) => el('b', { textContent: n % 10 })));
+  columnas.push({ columna, destino: 10 + Number(ch) });
+  return el('span', { className: 'digito', ariaHidden: 'true' }, columna);
+}));
+
+// Al llegar a la sección: ruedan los dígitos, se llena la barra y suben Spotify y YouTube.
+function arrancarContador() {
+  columnas.forEach(({ columna, destino }, n) => {
+    columna.style.transitionDelay = `${n * 70}ms`;
+    columna.style.transform = `translateY(${-destino * 1.2}em)`;
+  });
+  document.querySelector('.contador').classList.add('lleno');
+  const partes = [[cifras[0], spotify], [cifras[1], youtube]];
   const inicio = performance.now();
   requestAnimationFrame(function paso(ahora) {
-    const t = Math.min(1, Math.max(0, (ahora - inicio) / 1400));
-    $('total').textContent = entero.format(Math.round(total * (1 - (1 - t) ** 3)));
+    const t = Math.min(1, Math.max(0, (ahora - inicio) / 1600));
+    partes.forEach(([caja, valor]) => (caja.querySelector('dd').textContent = corto.format(Math.round(valor * (1 - (1 - t) ** 3)))));
     if (t < 1) requestAnimationFrame(paso);
   });
 }
+
+// Ejecuta algo una sola vez, cuando el elemento entra en pantalla.
+function alVerse(elemento, hacer, umbral = 0.35) {
+  const vista = new IntersectionObserver(([e]) => {
+    if (!e.isIntersecting) return;
+    vista.disconnect();
+    hacer();
+  }, { threshold: umbral });
+  vista.observe(elemento);
+}
+alVerse(document.querySelector('.contador'), arrancarContador);
 
 // Artistas, ordenados por reproducciones
 const propios = new Set(P.alias.map((a) => a.toLowerCase()));
@@ -206,6 +235,30 @@ $('listaServicios').append(...P.servicios.map((s) => el('article', { className: 
   el('h3', { textContent: s.titulo }),
   el('p', { textContent: s.resumen }),
   el('ul', {}, ...s.incluye.map((i) => el('li', { textContent: i }))))));
+
+// Tarjetas de servicios: entran una tras otra y un brillo sigue al cursor.
+const tarjetas = [...$('listaServicios').children];
+tarjetas.forEach((t, n) => {
+  t.classList.add('espera');
+  t.style.setProperty('--turno', `${n * 160}ms`);
+  t.addEventListener('pointermove', (e) => {
+    const r = t.getBoundingClientRect();
+    t.style.setProperty('--x', `${e.clientX - r.left}px`);
+    t.style.setProperty('--y', `${e.clientY - r.top}px`);
+  });
+  // En el celular se ven 4 puntos y el resto con "Ver todo".
+  const puntos = t.querySelectorAll('li').length;
+  if (puntos > 4) {
+    const boton = el('button', { className: 'ver-todo', type: 'button', textContent: `Ver todo (${puntos})`, ariaExpanded: 'false' });
+    boton.addEventListener('click', () => {
+      const abierto = t.classList.toggle('abierto');
+      boton.textContent = abierto ? 'Ver menos' : `Ver todo (${puntos})`;
+      boton.ariaExpanded = String(abierto);
+    });
+    t.append(boton);
+  }
+  alVerse(t, () => t.classList.remove('espera'), 0.1);
+});
 
 // El humo se carga después que la página y solo se mueve mientras está a la vista.
 addEventListener('load', () => {

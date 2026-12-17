@@ -1,6 +1,6 @@
 // Generado por actualizar.mjs: no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-16T23:46:00.545Z",
+ "actualizado": "2026-12-17T00:14:35.135Z",
  "canciones": [
   {
    "titulo": "Se Fue Viral",
@@ -16,8 +16,8 @@ window.DATOS = {
    "spotifyId": "71q4nNysHdBhXQJI9qnhNd",
    "youtubeId": "zc5U2KFCqW4",
    "muestra": "https://p.scdn.co/mp3-preview/a8d3ec06d723badc818613b8a96e34dc96566291",
-   "spotify": 33245807,
-   "youtube": 91867810
+   "spotify": 33253615,
+   "youtube": 91868219
   },
   {
    "titulo": "Party de Gangsters",
@@ -33,8 +33,8 @@ window.DATOS = {
    "spotifyId": "4uBFS0dpTUyZEGrjEGfZcs",
    "youtubeId": "il4CDATjYkw",
    "muestra": "https://p.scdn.co/mp3-preview/c8b31d2844bddeb6bb0426ee4d39ff6d9eca1072",
-   "spotify": 6288472,
-   "youtube": 44560495
+   "spotify": 6290784,
+   "youtube": 44560999
   },
   {
    "titulo": "Amor Fugaz",
@@ -50,8 +50,8 @@ window.DATOS = {
    "spotifyId": "5udFc94o8893fQQ6NZR1Aj",
    "youtubeId": "LFprqiYMlEM",
    "muestra": "https://p.scdn.co/mp3-preview/90a5ae1bc8454ecdea1c85f23b9aeab44c60f04c",
-   "spotify": 29656455,
-   "youtube": 11699345
+   "spotify": 29720393,
+   "youtube": 11699691
   },
   {
    "titulo": "Boomerang",
@@ -67,8 +67,8 @@ window.DATOS = {
    "spotifyId": "7MdclwUP8MRh92aWSrkjrw",
    "youtubeId": "nWz54k0uShQ",
    "muestra": "https://p.scdn.co/mp3-preview/b3caf1d4241b0249d86f34e6c68cc0edcc757ca6",
-   "spotify": 18020071,
-   "youtube": 3917799
+   "spotify": 18049942,
+   "youtube": 3917883
   },
   {
    "titulo": "2 Extraños",
@@ -84,7 +84,7 @@ window.DATOS = {
    "spotifyId": "71B22Wm5gCPZirOHlG2pR0",
    "youtubeId": "uIZdjB9Gn0I",
    "muestra": "https://p.scdn.co/mp3-preview/2cd3d5b59020bb81a0677991df94671b326f64a5",
-   "spotify": 2642158,
+   "spotify": 2646154,
    "youtube": 798429
   },
   {
@@ -101,7 +101,7 @@ window.DATOS = {
    "spotifyId": "4QH1EPLR9SSofMDfyyOHQr",
    "youtubeId": "ZgRGKwNOmwI",
    "muestra": "https://p.scdn.co/mp3-preview/d649ef66f1aed4a2c7b6799e871bccc1ee1e4b5a",
-   "spotify": 2072096,
+   "spotify": 2074319,
    "youtube": 61444
   },
   {
@@ -118,8 +118,8 @@ window.DATOS = {
    "spotifyId": "2G3SjypscY2BrVQWKcckau",
    "youtubeId": "k9P23XudPpM",
    "muestra": "https://p.scdn.co/mp3-preview/d341b0a857dd6945a08fd20c304e23017cfd0b49",
-   "spotify": 681776,
-   "youtube": 2231501
+   "spotify": 681807,
+   "youtube": 2231573
   },
   {
    "titulo": "Brindo",
@@ -135,7 +135,7 @@ window.DATOS = {
    "spotifyId": "2PUU09IIUDxSNtg5mMB4up",
    "youtubeId": null,
    "muestra": "https://p.scdn.co/mp3-preview/b1c020b08c4e50a5968e3e4d8ceb765252d98943",
-   "spotify": 1672460,
+   "spotify": 1674639,
    "youtube": 0
   },
   {
@@ -152,7 +152,7 @@ window.DATOS = {
    "spotifyId": "2TsXkhh43EeIQyER4knt17",
    "youtubeId": "Quit2XGcErA",
    "muestra": "https://p.scdn.co/mp3-preview/b345cd945b9bd647c3d7caf664605f6a518b8b04",
-   "spotify": 1541690,
+   "spotify": 1544329,
    "youtube": 343242
   },
   {
@@ -169,7 +169,7 @@ window.DATOS = {
    "spotifyId": "5xnQiCKwKZ4MkNYk311AuL",
    "youtubeId": "JnnlSG2m54A",
    "muestra": "https://p.scdn.co/mp3-preview/cc29529bae0f0f199896fbc64124eae4c3b46ac2",
-   "spotify": 3493468,
+   "spotify": 3508976,
    "youtube": 290119
   },
   {
@@ -186,7 +186,7 @@ window.DATOS = {
    "spotifyId": "6nhwpEdpzmTe1OzYOZBBuY",
    "youtubeId": "YVkShZbhoNU",
    "muestra": "https://p.scdn.co/mp3-preview/187ba98b11214c35da939409f69a324e3b976113",
-   "spotify": 1431403,
+   "spotify": 1439174,
    "youtube": 440974
   },
   {
@@ -203,7 +203,7 @@ window.DATOS = {
    "spotifyId": "21yGsXEd52QIoKSzEeP2gt",
    "youtubeId": "S8VJmMLBbq0",
    "muestra": "https://p.scdn.co/mp3-preview/9efa932495120a3268a3b556913dd530d009268d",
-   "spotify": 32804,
+   "spotify": 32910,
    "youtube": 15512
   },
   {
@@ -220,7 +220,7 @@ window.DATOS = {
    "spotifyId": "7ngqoExmEfncD2Er9RPr6M",
    "youtubeId": "a6tPTsGBgco",
    "muestra": "https://p.scdn.co/mp3-preview/a5fa28877b4e32d25d741021d2402a190dfabf42",
-   "spotify": 122335,
+   "spotify": 122685,
    "youtube": 149165
   },
   {
@@ -237,7 +237,7 @@ window.DATOS = {
    "spotifyId": "4HvayXqJgswULJVVBWbPE2",
    "youtubeId": "Nu-iUkPdqs0",
    "muestra": "https://p.scdn.co/mp3-preview/0082f96650a700eb73b56c7b70237528f8003641",
-   "spotify": 94333,
+   "spotify": 94516,
    "youtube": 174933
   },
   {
@@ -254,7 +254,7 @@ window.DATOS = {
    "spotifyId": "1pK3qNX56TE2FGkhQcBJIz",
    "youtubeId": "omoPTV6z3VM",
    "muestra": "https://p.scdn.co/mp3-preview/0b19774cc2ad7b21802ec9e60ea8997b9bf98670",
-   "spotify": 943723,
+   "spotify": 944709,
    "youtube": 636746
   },
   {
@@ -271,8 +271,8 @@ window.DATOS = {
    "spotifyId": "4Tw4rZT40cszJqWAUGhcMn",
    "youtubeId": "SxXnCW98T10",
    "muestra": "https://p.scdn.co/mp3-preview/7537cbca689bf6c3ff7b0166edc95db8e60aa37d",
-   "spotify": 1829208,
-   "youtube": 870468
+   "spotify": 1830731,
+   "youtube": 870573
   },
   {
    "titulo": "Na´de Dramas",
@@ -288,7 +288,7 @@ window.DATOS = {
    "spotifyId": "7yPgG1zEu1WRxDlaJKYnRo",
    "youtubeId": "iCQU-RdEblQ",
    "muestra": "https://p.scdn.co/mp3-preview/3a930f6afa85a5bc84761cbc335bff53d2fe187d",
-   "spotify": 894556,
+   "spotify": 895720,
    "youtube": 355868
   },
   {
@@ -305,7 +305,7 @@ window.DATOS = {
    "spotifyId": "2j3WSoUvwCPC307gzU0POO",
    "youtubeId": "2FvBrDjrNL4",
    "muestra": "https://p.scdn.co/mp3-preview/a9eb1f48f62976939bb8594479273eb69be98cdd",
-   "spotify": 560353,
+   "spotify": 560780,
    "youtube": 353300
   },
   {
@@ -322,8 +322,8 @@ window.DATOS = {
    "spotifyId": "73JDXlfnsNPoNlD4vpPuak",
    "youtubeId": "b_5bpBKZ9R0",
    "muestra": "https://p.scdn.co/mp3-preview/662a937dbc5e557917970b6aa1edb7815206afe9",
-   "spotify": 375037,
-   "youtube": 584466
+   "spotify": 375253,
+   "youtube": 584507
   }
  ],
  "fotos": {
@@ -350,6 +350,11 @@ window.DATOS = {
    "dia": "2026-12-16",
    "total": 264949821,
    "canciones": 19
+  },
+  {
+   "dia": "2026-12-17",
+   "total": 265094613,
+   "canciones": 19
   }
  ],
  "cuentas": {
@@ -362,13 +367,13 @@ window.DATOS = {
     "4oZolC0sCwCAKqsNXfRlVS",
     "2Hxu0Wmd7FUm0euCVInVrN"
    ],
-   "n": 33245807
+   "n": 33253615
   },
   "yt:zc5U2KFCqW4": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 91867810
+   "n": 91868219
   },
   "sp:4uBFS0dpTUyZEGrjEGfZcs": {
    "titulo": "Party de Gangsters",
@@ -379,13 +384,13 @@ window.DATOS = {
     "6SHszElyg65TSgaP3YsAZ5",
     "6GRwwWAtmusrgAL5JF9Dfr"
    ],
-   "n": 6288472
+   "n": 6290784
   },
   "yt:il4CDATjYkw": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 44560495
+   "n": 44560999
   },
   "sp:5udFc94o8893fQQ6NZR1Aj": {
    "titulo": "Amor Fugaz",
@@ -397,13 +402,13 @@ window.DATOS = {
     "5VWqDJQziNeUjSkOCzweGH",
     "74CA7WjisOioFzIoREi20s"
    ],
-   "n": 29656455
+   "n": 29720393
   },
   "yt:LFprqiYMlEM": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 11699345
+   "n": 11699691
   },
   "sp:7MdclwUP8MRh92aWSrkjrw": {
    "titulo": "Boomerang",
@@ -415,13 +420,13 @@ window.DATOS = {
     "5VWqDJQziNeUjSkOCzweGH",
     "74CA7WjisOioFzIoREi20s"
    ],
-   "n": 18020071
+   "n": 18049942
   },
   "yt:nWz54k0uShQ": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 3917799
+   "n": 3917883
   },
   "sp:71B22Wm5gCPZirOHlG2pR0": {
    "titulo": "2 Extraños",
@@ -433,7 +438,7 @@ window.DATOS = {
     "5VWqDJQziNeUjSkOCzweGH",
     "74CA7WjisOioFzIoREi20s"
    ],
-   "n": 2642158
+   "n": 2646154
   },
   "yt:uIZdjB9Gn0I": {
    "titulo": "",
@@ -451,7 +456,7 @@ window.DATOS = {
     "5VWqDJQziNeUjSkOCzweGH",
     "74CA7WjisOioFzIoREi20s"
    ],
-   "n": 2072096
+   "n": 2074319
   },
   "yt:ZgRGKwNOmwI": {
    "titulo": "",
@@ -467,13 +472,13 @@ window.DATOS = {
    "ids": [
     "5U5wYVqrbD6J8SK4kNhau4"
    ],
-   "n": 681776
+   "n": 681807
   },
   "yt:k9P23XudPpM": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 2231501
+   "n": 2231573
   },
   "sp:2PUU09IIUDxSNtg5mMB4up": {
    "titulo": "Brindo",
@@ -484,7 +489,7 @@ window.DATOS = {
     "7HSeegdmjLYRJpkOYIaZIW",
     "7j6lJVKmCFlcXtfMDf57gP"
    ],
-   "n": 1672460
+   "n": 1674639
   },
   "sp:2TsXkhh43EeIQyER4knt17": {
    "titulo": "Solo Amigos",
@@ -496,7 +501,7 @@ window.DATOS = {
     "5VWqDJQziNeUjSkOCzweGH",
     "74CA7WjisOioFzIoREi20s"
    ],
-   "n": 1541690
+   "n": 1544329
   },
   "yt:Quit2XGcErA": {
    "titulo": "",
@@ -513,7 +518,7 @@ window.DATOS = {
     "7j6lJVKmCFlcXtfMDf57gP",
     "4bFcNlqngm7XibeU7HW3IR"
    ],
-   "n": 3493468
+   "n": 3508976
   },
   "yt:JnnlSG2m54A": {
    "titulo": "",
@@ -530,7 +535,7 @@ window.DATOS = {
     "7j6lJVKmCFlcXtfMDf57gP",
     "7h7LjA71LfeSKizl1Vrevu"
    ],
-   "n": 1431403
+   "n": 1439174
   },
   "yt:YVkShZbhoNU": {
    "titulo": "",
@@ -548,7 +553,7 @@ window.DATOS = {
     "0CfY2Tmq7MWSzwMuJT2TNI",
     "6MN166wZCu4ZHA1MRTj9M3"
    ],
-   "n": 32804
+   "n": 32910
   },
   "yt:S8VJmMLBbq0": {
    "titulo": "",
@@ -566,7 +571,7 @@ window.DATOS = {
     "0CfY2Tmq7MWSzwMuJT2TNI",
     "6MN166wZCu4ZHA1MRTj9M3"
    ],
-   "n": 122335
+   "n": 122685
   },
   "yt:a6tPTsGBgco": {
    "titulo": "",
@@ -590,7 +595,7 @@ window.DATOS = {
     "6e7knXUrhWcp85TTN6za9z",
     "0CfY2Tmq7MWSzwMuJT2TNI"
    ],
-   "n": 94333
+   "n": 94516
   },
   "yt:Nu-iUkPdqs0": {
    "titulo": "",
@@ -613,7 +618,7 @@ window.DATOS = {
     "6o2nO0MbB1Iyf7PSsBE7hI",
     "0bfTA4Mx1YVZiNosumAsVO"
    ],
-   "n": 943723
+   "n": 944709
   },
   "yt:omoPTV6z3VM": {
    "titulo": "",
@@ -636,13 +641,13 @@ window.DATOS = {
     "6o2nO0MbB1Iyf7PSsBE7hI",
     "0bfTA4Mx1YVZiNosumAsVO"
    ],
-   "n": 1829208
+   "n": 1830731
   },
   "yt:SxXnCW98T10": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 471565
+   "n": 471670
   },
   "yt:-WyMPanou4k": {
    "titulo": "",
@@ -659,7 +664,7 @@ window.DATOS = {
     "6o2nO0MbB1Iyf7PSsBE7hI",
     "0bfTA4Mx1YVZiNosumAsVO"
    ],
-   "n": 894556
+   "n": 895720
   },
   "yt:iCQU-RdEblQ": {
    "titulo": "",
@@ -682,7 +687,7 @@ window.DATOS = {
     "6o2nO0MbB1Iyf7PSsBE7hI",
     "0bfTA4Mx1YVZiNosumAsVO"
    ],
-   "n": 560353
+   "n": 560780
   },
   "yt:2FvBrDjrNL4": {
    "titulo": "",
@@ -704,13 +709,13 @@ window.DATOS = {
    "ids": [
     "7wGC5qN0WaLagtSprA8nTe"
    ],
-   "n": 375037
+   "n": 375253
   },
   "yt:b_5bpBKZ9R0": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 584466
+   "n": 584507
   }
  }
 };

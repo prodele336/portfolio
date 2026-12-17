@@ -119,9 +119,17 @@ h2, .servicio h3 { text-wrap: balance; }
 .prueba span { font-size: 14px; color: var(--suave); }
 
 .pasos, .resenas { text-align: center; }
-.pasos ol { list-style: none; counter-reset: paso; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 28px; }
-.pasos li { counter-increment: paso; padding: 24px 18px; border: 1px solid var(--linea); border-radius: 14px; background: rgba(21, 21, 21, .86); }
-.pasos li::before { content: counter(paso); display: grid; place-items: center; width: 36px; height: 36px; margin: 0 auto 14px; border-radius: 50%; background: var(--azul); font-weight: 700; }
+.camino { position: relative; margin-top: 28px; --avance: 0; }
+.pasos ol { list-style: none; counter-reset: paso; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; padding-top: 23px; }
+.pasos li { position: relative; counter-increment: paso; padding: 40px 18px 24px; border: 1px solid var(--linea); border-radius: 14px; background: rgba(21, 21, 21, .86); transition: transform .3s, border-color .3s, box-shadow .3s; }
+.pasos li::before { content: counter(paso); position: absolute; z-index: 2; top: -23px; left: calc(50% - 23px); display: grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; border: 2px solid #3a3a43; background: var(--fondo); color: var(--suave); font-weight: 700; transition: background .3s, border-color .3s, color .3s; }
+.pasos li.hecho { transform: translateY(-6px); border-color: rgba(1, 103, 254, .7); box-shadow: 0 16px 38px rgba(1, 103, 254, .22); }
+.pasos li.hecho::before { background: var(--azul); border-color: var(--celeste); color: #fff; animation: llegada .7s ease-out; }
+@keyframes llegada { 0% { transform: scale(.8); box-shadow: 0 0 0 0 rgba(133, 182, 255, .8); } 55% { transform: scale(1.18); } 100% { transform: scale(1); box-shadow: 0 0 0 18px rgba(133, 182, 255, 0); } }
+.ruta { position: absolute; z-index: 1; top: 22px; left: 16.6%; right: 16.6%; height: 3px; pointer-events: none; background: repeating-linear-gradient(90deg, #55555f 0 8px, transparent 8px 15px); }
+.ruta i { position: absolute; left: 0; top: 0; height: 100%; width: calc(var(--avance) * 100%); border-radius: 3px; background: var(--degradado); transition: width .25s ease-out, height .25s ease-out; }
+.ruta i::after { content: ''; position: absolute; right: -7px; bottom: -5.5px; width: 14px; height: 14px; border-radius: 50%; background: #fff; box-shadow: 0 0 14px 5px rgba(133, 182, 255, .85); opacity: 0; transition: opacity .3s; }
+.andando .ruta i::after { opacity: 1; }
 .pasos strong { display: block; }
 .pasos span { display: block; margin-top: 6px; font-size: 14px; color: var(--suave); text-wrap: balance; }
 
@@ -162,6 +170,14 @@ footer { padding-block: 24px 44px; border-top: 1px solid var(--linea); font-size
   .foto { aspect-ratio: 16/10; object-position: center 22%; order: -1; max-height: 340px; }
   h1 { font-size: min(76px, 11vw); }
   .servicios, .pasos ol, #listaResenas { grid-template-columns: minmax(0, 1fr); }
+  /* En vertical el camino baja por la izquierda */
+  .pasos ol { padding: 0 0 0 60px; gap: 18px; }
+  .pasos li { padding: 18px 16px; }
+  .pasos li::before { top: calc(50% - 23px); left: -60px; }
+  .pasos li.hecho { transform: translateX(4px); }
+  .ruta { left: 22px; right: auto; top: 40px; bottom: 40px; width: 3px; height: auto; background: repeating-linear-gradient(#55555f 0 8px, transparent 8px 15px); }
+  .ruta i { width: 100%; height: calc(var(--avance) * 100%); }
+  .ruta i::after { right: -5.5px; bottom: -7px; }
   .creditos ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .cierre br { display: inline; }
   .flota { display: none; }
@@ -185,7 +201,6 @@ footer { padding-block: 24px 44px; border-top: 1px solid var(--linea); font-size
   .destacados .fila { padding: 9px; }
   .destacados .pista:not(:first-child) .escuchas { font-size: 16px; }
   .destacados .escuchas small { display: none; }
-  .pasos li { padding: 18px 16px; }
   /* El título usa todo el ancho; las reproducciones pasan debajo */
   .fila { grid-template-columns: 48px minmax(0, 1fr) 40px; grid-template-areas: 'tapa info play' 'tapa cifra play'; gap: 3px 10px; padding: 10px 7px; }
   .num, .nivel { display: none; }

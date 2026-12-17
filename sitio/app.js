@@ -215,3 +215,32 @@ addEventListener('load', () => {
   }));
   document.querySelectorAll('.humo video').forEach((v) => vista.observe(v));
 });
+
+// Camino de "Cómo trabajamos": avanza con el cursor; sin cursor, al bajar la página.
+{
+  const camino = $('camino');
+  const pasos = [...$('listaPasos').children];
+  const ancho = matchMedia('(min-width: 861px)');
+  const conCursor = matchMedia('(hover: hover)');
+  const avanzar = (n) => {
+    const p = Math.min(1, Math.max(0, n));
+    camino.style.setProperty('--avance', p);
+    camino.classList.toggle('andando', p > 0 && p < 1);
+    // Cada paso se enciende cuando el camino llega a su número.
+    pasos.forEach((li, i) => li.classList.toggle('hecho', p > 0 && p >= i / (pasos.length - 1) - 0.02));
+  };
+  const usaCursor = () => ancho.matches && conCursor.matches;
+  camino.addEventListener('pointermove', (e) => {
+    if (!usaCursor()) return;
+    const r = camino.querySelector('.ruta').getBoundingClientRect();
+    avanzar(Math.max(0.001, (e.clientX - r.left) / r.width));
+  });
+  const porScroll = () => {
+    if (usaCursor()) return;
+    const r = camino.querySelector('.ruta').getBoundingClientRect();
+    avanzar((innerHeight * 0.7 - r.top) / r.height);
+  };
+  addEventListener('scroll', porScroll, { passive: true });
+  addEventListener('resize', porScroll);
+  porScroll();
+}

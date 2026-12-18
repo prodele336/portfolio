@@ -64,25 +64,70 @@ $('cifras').append(...cifras);
 
 $('prueba').replaceChildren(el('strong', { textContent: `+${Math.floor(total / 1e6)} M` }), el('span', { textContent: 'reproducciones en temas que trabajé' }));
 
+// Entre una lectura y otra el número sigue subiendo despacio, con el ritmo de los últimos días.
+// Es una estimación: arranca un poco por debajo del dato real y avanza a ese ritmo.
+const misma = recientes.filter((h) => h.canciones === D.canciones.length);
+let ritmo = 1.3; // reproducciones por segundo mientras no haya historial suficiente
+if (misma.length > 1) {
+  const a = misma[0], b = misma[misma.length - 1];
+  const segundos = (new Date(b.dia) - new Date(a.dia)) / 1000;
+  if (segundos >= 3 * 864e2 && b.total > a.total) ritmo = Math.min(6, Math.max(0.2, (b.total - a.total) / segundos));
+}
+const arranque = total - Math.round(ritmo * 1500);
+
 // Total como contador mecánico: cada dígito es una columna que rueda hasta su número.
-const texto = entero.format(total);
+const texto = entero.format(arranque);
 const marcador = $('total');
 marcador.setAttribute('role', 'img');
 marcador.setAttribute('aria-label', texto);
 const columnas = [];
 marcador.replaceChildren(...[...texto].map((ch) => {
   if (!/\d/.test(ch)) return el('span', { textContent: ch, ariaHidden: 'true' });
-  const columna = el('i', {}, ...Array.from({ length: 20 }, (_, n) => el('b', { textContent: n % 10 })));
-  columnas.push({ columna, destino: 10 + Number(ch) });
+  const columna = el('i', {}, ...Array.from({ length: 30 }, (_, n) => el('b', { textContent: n % 10 })));
+  const cifra = Number(ch);
+  columnas.push({ columna, cifra, pos: 10 + cifra });
   return el('span', { className: 'digito', ariaHidden: 'true' }, columna);
 }));
+const mover = (c) => (c.columna.style.transform = `translateY(${-c.pos * 1.2}em)`);
+
+// Después de rodar, cada tanto suma lo que corresponde. Al pasar de 9 a 0 la columna sigue hacia adelante.
+function seguirContando() {
+  const inicio = Date.now();
+  columnas.forEach((c) => {
+    c.columna.style.transitionDelay = '0ms';
+    c.columna.style.transitionDuration = '.7s';
+    c.columna.addEventListener('transitionend', () => {
+      if (c.pos < 20) return;
+      c.pos -= 10;
+      c.columna.style.transition = 'none';
+      mover(c);
+      void c.columna.offsetHeight;
+      c.columna.style.transition = '';
+      c.columna.style.transitionDuration = '.7s';
+    });
+  });
+  setInterval(() => {
+    if (document.hidden) return;
+    const digitos = String(arranque + Math.floor((ritmo * (Date.now() - inicio)) / 1000));
+    if (digitos.length !== columnas.length) return;
+    columnas.forEach((c, n) => {
+      const nuevo = Number(digitos[n]);
+      const pasos = (nuevo - c.cifra + 10) % 10;
+      if (!pasos) return;
+      c.pos += pasos;
+      c.cifra = nuevo;
+      mover(c);
+    });
+  }, 700);
+}
 
 // Al llegar a la sección: ruedan los dígitos, se llena la barra y suben Spotify y YouTube.
 function arrancarContador() {
-  columnas.forEach(({ columna, destino }, n) => {
-    columna.style.transitionDelay = `${n * 70}ms`;
-    columna.style.transform = `translateY(${-destino * 1.2}em)`;
+  columnas.forEach((c, n) => {
+    c.columna.style.transitionDelay = `${n * 70}ms`;
+    mover(c);
   });
+  setTimeout(seguirContando, 2800);
   document.querySelector('.contador').classList.add('lleno');
   const partes = [[cifras[0], spotify], [cifras[1], youtube]];
   const inicio = performance.now();

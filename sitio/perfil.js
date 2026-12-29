@@ -2,7 +2,7 @@
 window.PERFIL = {
   nombre: 'Prod Ele',
   titular: 'Productor musical',
-  ubicacion: 'Buenos Aires, Argentina',
+  ubicacion: 'Trabajo 100% online',
   desde: 2019,
   cancionesTrabajadas: '+200',
   intro: 'Beats a medida, producción de voces, mezcla y máster. De tu habitación a Spotify y YouTube.',

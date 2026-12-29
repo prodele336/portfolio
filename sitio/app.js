@@ -19,7 +19,7 @@ const chica = (u) => u.replace('ab67616d0000b273', 'ab67616d00001e02').replace('
 $('nombre').textContent = P.nombre;
 $('intro').textContent = P.intro;
 if ($('foto').getAttribute('src') !== P.foto) $('foto').src = P.foto;
-$('foto').alt = P.nombre;
+$('foto').alt = `${P.nombre}, ${P.titular.toLowerCase()} de ${P.ubicacion.split(',')[0]}`;
 document.querySelectorAll('[data-contacto]').forEach((a) => (a.href = P.contacto));
 
 // Redes (iconos propios, dibujados con trazos simples)

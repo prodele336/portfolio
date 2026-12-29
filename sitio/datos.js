@@ -1,6 +1,6 @@
 // Generado por actualizar.mjs: no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T15:33:40.465Z",
+ "actualizado": "2026-12-29T16:55:24.604Z",
  "canciones": [
   {
    "titulo": "Se Fue Viral",
@@ -17,7 +17,7 @@ window.DATOS = {
    "youtubeId": "zc5U2KFCqW4",
    "muestra": "https://p.scdn.co/mp3-preview/a8d3ec06d723badc818613b8a96e34dc96566291",
    "spotify": 33352918,
-   "youtube": 92010100
+   "youtube": 92010901
   },
   {
    "titulo": "Party de Gangsters",
@@ -34,7 +34,7 @@ window.DATOS = {
    "youtubeId": "il4CDATjYkw",
    "muestra": "https://p.scdn.co/mp3-preview/c8b31d2844bddeb6bb0426ee4d39ff6d9eca1072",
    "spotify": 6319157,
-   "youtube": 44744658
+   "youtube": 44745276
   },
   {
    "titulo": "Amor Fugaz",
@@ -51,7 +51,7 @@ window.DATOS = {
    "youtubeId": "LFprqiYMlEM",
    "muestra": "https://p.scdn.co/mp3-preview/90a5ae1bc8454ecdea1c85f23b9aeab44c60f04c",
    "spotify": 30485854,
-   "youtube": 11832930
+   "youtube": 11833895
   },
   {
    "titulo": "Boomerang",
@@ -68,7 +68,7 @@ window.DATOS = {
    "youtubeId": "nWz54k0uShQ",
    "muestra": "https://p.scdn.co/mp3-preview/b3caf1d4241b0249d86f34e6c68cc0edcc757ca6",
    "spotify": 18426251,
-   "youtube": 3956725
+   "youtube": 3957013
   },
   {
    "titulo": "2 Extraños",
@@ -85,7 +85,7 @@ window.DATOS = {
    "youtubeId": "uIZdjB9Gn0I",
    "muestra": "https://p.scdn.co/mp3-preview/2cd3d5b59020bb81a0677991df94671b326f64a5",
    "spotify": 2692041,
-   "youtube": 812915
+   "youtube": 813148
   },
   {
    "titulo": "Welcome to Cumbia",
@@ -102,7 +102,7 @@ window.DATOS = {
    "youtubeId": "ZgRGKwNOmwI",
    "muestra": "https://p.scdn.co/mp3-preview/d649ef66f1aed4a2c7b6799e871bccc1ee1e4b5a",
    "spotify": 2108977,
-   "youtube": 62289
+   "youtube": 62298
   },
   {
    "titulo": "Fumo 420",
@@ -119,7 +119,7 @@ window.DATOS = {
    "youtubeId": "k9P23XudPpM",
    "muestra": "https://p.scdn.co/mp3-preview/d341b0a857dd6945a08fd20c304e23017cfd0b49",
    "spotify": 682532,
-   "youtube": 2237076
+   "youtube": 2237071
   },
   {
    "titulo": "Brindo",
@@ -153,7 +153,7 @@ window.DATOS = {
    "youtubeId": "Quit2XGcErA",
    "muestra": "https://p.scdn.co/mp3-preview/b345cd945b9bd647c3d7caf664605f6a518b8b04",
    "spotify": 1578693,
-   "youtube": 347430
+   "youtube": 347463
   },
   {
    "titulo": "Me Niego A Soltar",
@@ -170,7 +170,7 @@ window.DATOS = {
    "youtubeId": "JnnlSG2m54A",
    "muestra": "https://p.scdn.co/mp3-preview/cc29529bae0f0f199896fbc64124eae4c3b46ac2",
    "spotify": 3725628,
-   "youtube": 295916
+   "youtube": 295913
   },
   {
    "titulo": "Coincidir",
@@ -187,7 +187,7 @@ window.DATOS = {
    "youtubeId": "YVkShZbhoNU",
    "muestra": "https://p.scdn.co/mp3-preview/187ba98b11214c35da939409f69a324e3b976113",
    "spotify": 1564037,
-   "youtube": 448325
+   "youtube": 448385
   },
   {
    "titulo": "OTRA RONDA",
@@ -204,7 +204,7 @@ window.DATOS = {
    "youtubeId": "S8VJmMLBbq0",
    "muestra": "https://p.scdn.co/mp3-preview/9efa932495120a3268a3b556913dd530d009268d",
    "spotify": 33900,
-   "youtube": 16044
+   "youtube": 16048
   },
   {
    "titulo": "TE AMO",
@@ -221,7 +221,7 @@ window.DATOS = {
    "youtubeId": "a6tPTsGBgco",
    "muestra": "https://p.scdn.co/mp3-preview/a5fa28877b4e32d25d741021d2402a190dfabf42",
    "spotify": 129077,
-   "youtube": 152868
+   "youtube": 152886
   },
   {
    "titulo": "MORE",
@@ -238,7 +238,7 @@ window.DATOS = {
    "youtubeId": "Nu-iUkPdqs0",
    "muestra": "https://p.scdn.co/mp3-preview/0082f96650a700eb73b56c7b70237528f8003641",
    "spotify": 96943,
-   "youtube": 179485
+   "youtube": 179472
   },
   {
    "titulo": "PARA VOLVER",
@@ -255,7 +255,7 @@ window.DATOS = {
    "youtubeId": "omoPTV6z3VM",
    "muestra": "https://p.scdn.co/mp3-preview/0b19774cc2ad7b21802ec9e60ea8997b9bf98670",
    "spotify": 961075,
-   "youtube": 648173
+   "youtube": 648253
   },
   {
    "titulo": "SE ROBÓ MI CORAZÓN",
@@ -272,7 +272,7 @@ window.DATOS = {
    "youtubeId": "SxXnCW98T10",
    "muestra": "https://p.scdn.co/mp3-preview/7537cbca689bf6c3ff7b0166edc95db8e60aa37d",
    "spotify": 1865076,
-   "youtube": 884841
+   "youtube": 884840
   },
   {
    "titulo": "Na´de Dramas",
@@ -289,7 +289,7 @@ window.DATOS = {
    "youtubeId": "iCQU-RdEblQ",
    "muestra": "https://p.scdn.co/mp3-preview/3a930f6afa85a5bc84761cbc335bff53d2fe187d",
    "spotify": 907621,
-   "youtube": 359013
+   "youtube": 359037
   },
   {
    "titulo": "ME CANSE DE BUSCARTE",
@@ -306,7 +306,7 @@ window.DATOS = {
    "youtubeId": "2FvBrDjrNL4",
    "muestra": "https://p.scdn.co/mp3-preview/a9eb1f48f62976939bb8594479273eb69be98cdd",
    "spotify": 567042,
-   "youtube": 355614
+   "youtube": 355620
   },
   {
    "titulo": "Disculpa Ma",
@@ -323,7 +323,7 @@ window.DATOS = {
    "youtubeId": "b_5bpBKZ9R0",
    "muestra": "https://p.scdn.co/mp3-preview/662a937dbc5e557917970b6aa1edb7815206afe9",
    "spotify": 377630,
-   "youtube": 588830
+   "youtube": 588841
   }
  ],
  "fotos": {
@@ -413,7 +413,7 @@ window.DATOS = {
   },
   {
    "dia": "2026-12-29",
-   "total": 267507534,
+   "total": 267510662,
    "canciones": 19
   }
  ],
@@ -433,7 +433,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 92010100
+   "n": 92010901
   },
   "sp:4uBFS0dpTUyZEGrjEGfZcs": {
    "titulo": "Party de Gangsters",
@@ -450,7 +450,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 44744658
+   "n": 44745276
   },
   "sp:5udFc94o8893fQQ6NZR1Aj": {
    "titulo": "Amor Fugaz",
@@ -468,7 +468,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 11832930
+   "n": 11833895
   },
   "sp:7MdclwUP8MRh92aWSrkjrw": {
    "titulo": "Boomerang",
@@ -486,7 +486,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 3956725
+   "n": 3957013
   },
   "sp:71B22Wm5gCPZirOHlG2pR0": {
    "titulo": "2 Extraños",
@@ -504,7 +504,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 812915
+   "n": 813148
   },
   "sp:4QH1EPLR9SSofMDfyyOHQr": {
    "titulo": "Welcome to Cumbia",
@@ -522,7 +522,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 62289
+   "n": 62298
   },
   "sp:2G3SjypscY2BrVQWKcckau": {
    "titulo": "Fumo 420",
@@ -538,7 +538,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 2237076
+   "n": 2237071
   },
   "sp:2PUU09IIUDxSNtg5mMB4up": {
    "titulo": "Brindo",
@@ -567,7 +567,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 347430
+   "n": 347463
   },
   "sp:5xnQiCKwKZ4MkNYk311AuL": {
    "titulo": "Me Niego A Soltar",
@@ -584,7 +584,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 295916
+   "n": 295913
   },
   "sp:6nhwpEdpzmTe1OzYOZBBuY": {
    "titulo": "Coincidir",
@@ -601,7 +601,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 448325
+   "n": 448385
   },
   "sp:21yGsXEd52QIoKSzEeP2gt": {
    "titulo": "OTRA RONDA",
@@ -619,7 +619,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 16044
+   "n": 16048
   },
   "sp:7ngqoExmEfncD2Er9RPr6M": {
    "titulo": "TE AMO",
@@ -637,13 +637,13 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 91706
+   "n": 91722
   },
   "yt:n3CBm1Hzm4o": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 61162
+   "n": 61164
   },
   "sp:4HvayXqJgswULJVVBWbPE2": {
    "titulo": "MORE",
@@ -661,13 +661,13 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 126226
+   "n": 126218
   },
   "yt:O5ia6emsBSs": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 53259
+   "n": 53254
   },
   "sp:1pK3qNX56TE2FGkhQcBJIz": {
    "titulo": "PARA VOLVER",
@@ -684,13 +684,13 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 362915
+   "n": 362953
   },
   "yt:Bn8fSpGtjCo": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 285258
+   "n": 285300
   },
   "sp:4Tw4rZT40cszJqWAUGhcMn": {
    "titulo": "SE ROBÓ MI CORAZÓN",
@@ -707,13 +707,13 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 478506
+   "n": 478504
   },
   "yt:-WyMPanou4k": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 406335
+   "n": 406336
   },
   "sp:7yPgG1zEu1WRxDlaJKYnRo": {
    "titulo": "Na´de Dramas",
@@ -730,13 +730,13 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 141618
+   "n": 141636
   },
   "yt:nLGHegqmLBc": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 217395
+   "n": 217401
   },
   "sp:2j3WSoUvwCPC307gzU0POO": {
    "titulo": "ME CANSE DE BUSCARTE",
@@ -753,13 +753,13 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 107671
+   "n": 107672
   },
   "yt:ZR5UGDBKuDg": {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 247943
+   "n": 247948
   },
   "sp:73JDXlfnsNPoNlD4vpPuak": {
    "titulo": "Disculpa Ma",
@@ -775,7 +775,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 588830
+   "n": 588841
   }
  }
 };

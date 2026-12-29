@@ -1,6 +1,6 @@
 // Generado por actualizar.mjs: no editar a mano.
 window.DATOS = {
- "actualizado": "2026-12-29T15:28:42.959Z",
+ "actualizado": "2026-12-29T15:33:40.465Z",
  "canciones": [
   {
    "titulo": "Se Fue Viral",
@@ -17,7 +17,7 @@ window.DATOS = {
    "youtubeId": "zc5U2KFCqW4",
    "muestra": "https://p.scdn.co/mp3-preview/a8d3ec06d723badc818613b8a96e34dc96566291",
    "spotify": 33352918,
-   "youtube": 92010046
+   "youtube": 92010100
   },
   {
    "titulo": "Party de Gangsters",
@@ -34,7 +34,7 @@ window.DATOS = {
    "youtubeId": "il4CDATjYkw",
    "muestra": "https://p.scdn.co/mp3-preview/c8b31d2844bddeb6bb0426ee4d39ff6d9eca1072",
    "spotify": 6319157,
-   "youtube": 44744627
+   "youtube": 44744658
   },
   {
    "titulo": "Amor Fugaz",
@@ -51,7 +51,7 @@ window.DATOS = {
    "youtubeId": "LFprqiYMlEM",
    "muestra": "https://p.scdn.co/mp3-preview/90a5ae1bc8454ecdea1c85f23b9aeab44c60f04c",
    "spotify": 30485854,
-   "youtube": 11832873
+   "youtube": 11832930
   },
   {
    "titulo": "Boomerang",
@@ -68,7 +68,7 @@ window.DATOS = {
    "youtubeId": "nWz54k0uShQ",
    "muestra": "https://p.scdn.co/mp3-preview/b3caf1d4241b0249d86f34e6c68cc0edcc757ca6",
    "spotify": 18426251,
-   "youtube": 3956712
+   "youtube": 3956725
   },
   {
    "titulo": "2 Extraños",
@@ -119,7 +119,7 @@ window.DATOS = {
    "youtubeId": "k9P23XudPpM",
    "muestra": "https://p.scdn.co/mp3-preview/d341b0a857dd6945a08fd20c304e23017cfd0b49",
    "spotify": 682532,
-   "youtube": 2237078
+   "youtube": 2237076
   },
   {
    "titulo": "Brindo",
@@ -221,7 +221,7 @@ window.DATOS = {
    "youtubeId": "a6tPTsGBgco",
    "muestra": "https://p.scdn.co/mp3-preview/a5fa28877b4e32d25d741021d2402a190dfabf42",
    "spotify": 129077,
-   "youtube": 152867
+   "youtube": 152868
   },
   {
    "titulo": "MORE",
@@ -238,7 +238,7 @@ window.DATOS = {
    "youtubeId": "Nu-iUkPdqs0",
    "muestra": "https://p.scdn.co/mp3-preview/0082f96650a700eb73b56c7b70237528f8003641",
    "spotify": 96943,
-   "youtube": 179496
+   "youtube": 179485
   },
   {
    "titulo": "PARA VOLVER",
@@ -255,7 +255,7 @@ window.DATOS = {
    "youtubeId": "omoPTV6z3VM",
    "muestra": "https://p.scdn.co/mp3-preview/0b19774cc2ad7b21802ec9e60ea8997b9bf98670",
    "spotify": 961075,
-   "youtube": 648200
+   "youtube": 648173
   },
   {
    "titulo": "SE ROBÓ MI CORAZÓN",
@@ -413,7 +413,7 @@ window.DATOS = {
   },
   {
    "dia": "2026-12-29",
-   "total": 267507418,
+   "total": 267507534,
    "canciones": 19
   }
  ],
@@ -433,7 +433,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 92010046
+   "n": 92010100
   },
   "sp:4uBFS0dpTUyZEGrjEGfZcs": {
    "titulo": "Party de Gangsters",
@@ -450,7 +450,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 44744627
+   "n": 44744658
   },
   "sp:5udFc94o8893fQQ6NZR1Aj": {
    "titulo": "Amor Fugaz",
@@ -468,7 +468,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 11832873
+   "n": 11832930
   },
   "sp:7MdclwUP8MRh92aWSrkjrw": {
    "titulo": "Boomerang",
@@ -486,7 +486,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 3956712
+   "n": 3956725
   },
   "sp:71B22Wm5gCPZirOHlG2pR0": {
    "titulo": "2 Extraños",
@@ -538,7 +538,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 2237078
+   "n": 2237076
   },
   "sp:2PUU09IIUDxSNtg5mMB4up": {
    "titulo": "Brindo",
@@ -637,7 +637,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 91705
+   "n": 91706
   },
   "yt:n3CBm1Hzm4o": {
    "titulo": "",
@@ -661,7 +661,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 126237
+   "n": 126226
   },
   "yt:O5ia6emsBSs": {
    "titulo": "",
@@ -690,7 +690,7 @@ window.DATOS = {
    "titulo": "",
    "canal": "",
    "fecha": "",
-   "n": 285285
+   "n": 285258
   },
   "sp:4Tw4rZT40cszJqWAUGhcMn": {
    "titulo": "SE ROBÓ MI CORAZÓN",
